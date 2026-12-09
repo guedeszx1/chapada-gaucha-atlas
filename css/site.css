@@ -100,25 +100,43 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:30px 20px 5
 .ano-resumo .ic{color:var(--verde);width:1.05em;height:1.05em}
 .leaflet-tooltip .ic{color:#c0392b}
 .pill .ic{vertical-align:-.15em}
-/* página Desenvolvimento */
-.dev{max-width:1100px;margin:0 auto;padding:28px 22px 60px}
-.dev .pag-cab h1{font-family:"EB Garamond",serif;font-size:2.6rem;margin:.1em 0}
-.dev .sub{max-width:760px}
-.dev-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin:24px 0}
-.dev-card{display:flex;gap:18px;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:22px}
-.dev-av{flex:none;width:68px;height:68px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font:600 1.4rem "EB Garamond",serif}
-.dev-card:nth-child(2) .dev-av{background:var(--terra)}
-.dev-card h2{font-family:"EB Garamond",serif;font-size:1.6rem;margin:0}
-.dev-papel{color:var(--suave);margin:.15em 0 .7em;font-weight:600}
-.dev-lista{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-direction:column;gap:6px;font-size:.93rem}
-.dev-lista li{display:flex;gap:8px;align-items:flex-start}
-.dev-lista .ic{color:var(--verde);flex:none;margin-top:3px}
-.dev-links{display:flex;gap:8px;flex-wrap:wrap;margin:0}
-.dev-links a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.dev-nota{font-size:.9rem;color:var(--suave);border-top:1px solid var(--linha);padding-top:14px}
 /* faixa de aviso acadêmico */
 .aviso-acad{display:flex;align-items:center;gap:8px;justify-content:center;background:#fbf3dc;border-bottom:1px solid #ead9a8;color:#6b5418;font-size:.82rem;padding:6px 16px;line-height:1.35;text-align:left}
 .aviso-acad .ic{flex:none;color:#b8860b}
 @media (max-width:700px){.aviso-acad{font-size:.74rem;padding:5px 10px}}
 .aviso-acad .av-c{display:none}
 @media (max-width:700px){.aviso-acad .av-l{display:none}.aviso-acad .av-c{display:inline}}
+/* página Desenvolvimento */
+.topo nav a.nav-dev{background:var(--terra);color:#fff;font-weight:600}
+.topo nav a.nav-dev:hover,.topo nav a.nav-dev.ativo{background:#9a6f1f;color:#fff}
+.dev{padding:0 0 60px}
+.dev-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#123f27 0%,#1f6b3f 55%,#3d8b4f 100%);color:#fff;padding:70px 22px 130px}
+.dev-curvas{position:absolute;inset:0;width:100%;height:100%}
+.dev-hero-txt{position:relative;max-width:1100px;margin:0 auto}
+.dev-selo{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 13px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 16px;color:#f5d98b}
+.dev-hero h1{color:#fff;font-family:"EB Garamond",serif;font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.05;margin:0 0 14px}
+.dev-hero-txt>p:last-child{font-size:1.15rem;max-width:640px;color:rgba(255,255,255,.88);margin:0}
+.dev-grade{position:relative;max-width:1100px;margin:-90px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.dev-card{background:#fff;border-radius:20px;padding:26px 26px 24px;box-shadow:0 18px 40px rgba(18,63,39,.18);border-top:6px solid var(--verde);transition:transform .2s,box-shadow .2s}
+.dev-c2{border-top-color:var(--terra)}
+.dev-card:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(18,63,39,.24)}
+.dev-topo{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.dev-av{flex:none;width:86px;height:86px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font:600 2rem "EB Garamond",serif;box-shadow:0 0 0 5px #fff,0 0 0 8px rgba(31,107,63,.25)}
+.dev-c2 .dev-av{background:var(--terra);box-shadow:0 0 0 5px #fff,0 0 0 8px rgba(184,134,43,.3)}
+.dev-card h2{font-family:"EB Garamond",serif;font-size:2rem;margin:0;line-height:1.1;color:var(--tinta)}
+.dev-papel{color:var(--verde);margin:.25em 0 0;font-weight:700;font-size:.95rem}
+.dev-c2 .dev-papel{color:#946a1c}
+.dev-lista{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-direction:column;gap:10px;font-size:.97rem}
+.dev-lista li{display:flex;gap:10px;align-items:flex-start;background:var(--fundo);border-radius:10px;padding:9px 12px}
+.dev-lista .ic{color:var(--verde);flex:none;margin-top:3px}
+.dev-c2 .dev-lista .ic{color:var(--terra)}
+.dev-links{display:flex;gap:10px;flex-wrap:wrap;margin:0}
+.dev-btn{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:600;font-size:.92rem;background:var(--verde);color:#fff;border-radius:10px;padding:10px 16px}
+.dev-c2 .dev-btn{background:var(--terra)}
+.dev-btn.sec{background:#fff;color:var(--verde);border:1.5px solid var(--verde)}
+.dev-btn:hover{filter:brightness(1.1)}
+.dev-nota{max-width:1100px;margin:34px auto 0;padding:0 22px;font-size:.9rem;color:var(--suave)}
+.dev-acad{display:flex;gap:10px;align-items:flex-start;background:#fbf3dc;border:1px solid #ead9a8;color:#6b5418;border-radius:12px;padding:12px 16px}
+.dev-acad .ic{flex:none;color:#b8860b;margin-top:3px}
+@media (max-width:700px){.dev-hero{padding:44px 18px 110px}.dev-grade{grid-template-columns:1fr}.dev-card{padding:20px}.dev-av{width:66px;height:66px;font-size:1.5rem}.dev-card h2{font-size:1.6rem}}
+main.dev{max-width:none;width:100%;margin:0;padding:0 0 60px}
