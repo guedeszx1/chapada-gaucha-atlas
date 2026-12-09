@@ -128,3 +128,23 @@ body.gp{height:100vh;overflow:hidden;display:flex;flex-direction:column}
 .diag-grafs:empty{display:none}
 #d6{grid-template-columns:1fr}
 @media (max-width:900px){.diag{padding:0}.diag-caixa{height:100%;border-radius:0}.diag-sec{grid-template-columns:1fr}.diag-grafs{grid-template-columns:1fr}.diag-nav{justify-content:flex-start}.gp-diag-btn{top:56px}}
+/* legenda fixa sobre o mapa */
+.gp-side-tit{display:flex;align-items:center;gap:8px;margin:0;font-size:1.05rem;color:var(--verde);font-family:"Public Sans",sans-serif;font-weight:700}
+.gp-leg{position:absolute;top:72px;right:12px;z-index:790;width:250px;max-height:calc(100% - 190px);display:flex;flex-direction:column;background:rgba(255,253,248,.96);border:1px solid var(--linha);border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.14);backdrop-filter:blur(4px)}
+.gp-leg-cab{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 6px 12px;border-bottom:1px solid var(--linha)}
+.gp-leg-cab b{display:flex;align-items:center;gap:6px;font-size:.88rem;color:var(--verde)}
+.gp-leg-cab button{border:1px solid var(--linha);background:#fff;border-radius:6px;width:26px;height:24px;cursor:pointer;font-size:1rem;line-height:1;color:var(--tinta)}
+.gp-leg .legenda{overflow-y:auto;padding:8px 12px 4px;font-size:.78rem;gap:0}
+.gp-leg.min .legenda{display:none}
+.gp-leg.min .gp-leg-cab{border-bottom:0}
+.gp-leg.min{width:auto}
+.gp-leg .leg-bloco{margin:0 0 10px;padding-bottom:8px;border-bottom:1px dashed var(--linha)}
+.gp-leg .leg-bloco:last-child{border-bottom:0;margin-bottom:2px}
+.gp-leg .leg-bloco>b{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:.82rem;margin-bottom:5px}
+.gp-leg .leg-ano{background:var(--verde);color:#fff;border-radius:99px;padding:0 7px;font-size:.72rem;font-weight:700}
+.gp-leg .leg-itens{display:grid;gap:3px}
+.gp-leg .leg-itens>div{display:flex;align-items:center;line-height:1.25}
+.gp-leg .legenda i{width:13px;height:13px;flex:none;margin-right:7px}
+.gp-leg small{display:block;color:#8a918c;font-size:.68rem;margin-top:4px}
+.gp-leg .vazio{color:var(--suave);margin:2px 0 8px}
+@media (max-width:900px){.gp-leg{top:110px;right:8px;width:210px;max-height:calc(100% - 230px)}}

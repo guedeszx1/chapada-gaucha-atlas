@@ -20,15 +20,18 @@
 <div class="gp-main">
   <aside class="gp-side" id="gpSide">
     <div class="gp-side-cab">
-      <div class="gp-tabs" role="tablist"><button class="ativa" data-tab="catalogo"><span data-ic="camadas"></span>Camadas</button><button data-tab="legenda"><span data-ic="mapa"></span>Legenda</button></div>
+      <h2 class="gp-side-tit"><span data-ic="camadas"></span>Camadas</h2>
       <button class="gp-fechar" data-fecha="gpSide" aria-label="Fechar painel">×</button>
     </div>
     <div class="gp-tab" id="tab-catalogo"><div id="catalogo"></div></div>
-    <div class="gp-tab" id="tab-legenda" hidden><div id="legenda" class="legenda"></div></div>
   </aside>
 
   <div class="gp-mapa">
     <div id="map"></div>
+    <div class="gp-leg" id="gpLeg" aria-label="Legenda do mapa">
+      <div class="gp-leg-cab"><b><span data-ic="mapa"></span>Legenda</b><button id="legMin" aria-expanded="true" aria-label="Recolher legenda" title="Recolher legenda">−</button></div>
+      <div id="legenda" class="legenda"></div>
+    </div>
     <div class="gp-tempo" id="gpTempo">
       <button id="play" aria-label="Animar os anos"></button>
       <span class="gp-tempo-rot" id="tempoRot">Uso da terra</span>

@@ -162,12 +162,15 @@ function geoportal(D, B, T) {
   // ---------- legenda
   function legenda() {
     const on = C.filter(c => ativa(c.id) && c.leg);
-    $("#legenda").innerHTML = on.length ? on.map(c => `<div class="leg-bloco"><b>${c.nome}${c.tempo ? ` · ${c.id === "chuva" && chuvaMedia ? "média" : ano}` : ""}</b>${c.leg()}<small style="color:#8a918c">Fonte: ${c.fonte}</small></div>`).join("") : '<p class="vazio">Nenhuma camada ligada.</p>';
+    $("#legenda").innerHTML = on.length ? on.map(c => `<div class="leg-bloco"><b>${c.nome}${c.tempo ? ` <span class="leg-ano">${c.id === "chuva" && chuvaMedia ? "média" : ano}</span>` : ""}</b><div class="leg-itens">${c.leg()}</div><small>Fonte: ${c.fonte}</small></div>`).join("") : '<p class="vazio">Ligue uma camada para ver a legenda.</p>';
   }
-  document.querySelectorAll(".gp-tabs button").forEach(b => b.addEventListener("click", () => {
-    document.querySelectorAll(".gp-tabs button").forEach(x => x.classList.toggle("ativa", x === b));
-    document.querySelectorAll(".gp-tab").forEach(t => t.hidden = t.id !== "tab-" + b.dataset.tab);
-  }));
+  $("#legMin").addEventListener("click", () => {
+    const min = $("#gpLeg").classList.toggle("min");
+    $("#legMin").textContent = min ? "+" : "−"; $("#legMin").setAttribute("aria-expanded", !min);
+    $("#legMin").title = $("#legMin").ariaLabel = min ? "Mostrar legenda" : "Recolher legenda";
+  });
+  if (matchMedia("(max-width:900px)").matches) $("#legMin").click();
+  ["click", "dblclick", "wheel", "mousedown", "touchstart"].forEach(ev => $("#gpLeg").addEventListener(ev, e => e.stopPropagation(), { passive: true }));
 
   // ---------- consulta por clique
   const marcador = L.circleMarker([0, 0], { pane: "pts", radius: 7, color: "#1f2a24", weight: 2, fillColor: "#fff", fillOpacity: 1 });
