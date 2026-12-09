@@ -116,3 +116,9 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:30px 20px 5
 .dev-links{display:flex;gap:8px;flex-wrap:wrap;margin:0}
 .dev-links a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 .dev-nota{font-size:.9rem;color:var(--suave);border-top:1px solid var(--linha);padding-top:14px}
+/* faixa de aviso acadêmico */
+.aviso-acad{display:flex;align-items:center;gap:8px;justify-content:center;background:#fbf3dc;border-bottom:1px solid #ead9a8;color:#6b5418;font-size:.82rem;padding:6px 16px;line-height:1.35;text-align:left}
+.aviso-acad .ic{flex:none;color:#b8860b}
+@media (max-width:700px){.aviso-acad{font-size:.74rem;padding:5px 10px}}
+.aviso-acad .av-c{display:none}
+@media (max-width:700px){.aviso-acad .av-l{display:none}.aviso-acad .av-c{display:inline}}
