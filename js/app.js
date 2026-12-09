@@ -49,8 +49,7 @@ function textos(T) {
   $("#titulo").textContent = T.titulo; $("#subtitulo").textContent = T.subtitulo; $("#pergunta").textContent = T.pergunta;
   $("#resumo").innerHTML = T.resumo.map(x => `<li>${x}</li>`).join("");
   for (const [k, s] of Object.entries(T.secoes)) {
-    const sec = document.getElementById(k === "lugar" ? "mapa" : k); if (!sec) continue;
-    if (k === "lugar") { sec.querySelector(".intro").insertAdjacentHTML("beforebegin", `<div class="txt">${s.texto.map(p => `<p>${p}</p>`).join("")}</div>`); continue; }
+    const sec = document.getElementById(k); if (!sec) continue;
     const h = sec.querySelector("h2"); if (h) h.textContent = s.titulo;
     const t = sec.querySelector(".txt"); if (t) t.innerHTML = s.texto.map(p => `<p>${p}</p>`).join("");
     const c = sec.querySelector(".como"); if (c && s.como_ler) c.textContent = s.como_ler;
@@ -71,84 +70,6 @@ function kpis(D) {
     ["+" + fmt(n(nk({ ind: "Tendência de temperatura" }).valor), 2) + " °C", "por década: a região está esquentando"],
   ];
   $("#kpis").innerHTML = k.map(([v, t, c]) => `<div class="kpi ${c || ""}"><b>${v}</b><span>${t}</span></div>`).join("");
-}
-
-// ---------- mapa
-function mapa(D, B) {
-  const bounds = B.bounds;
-  const map = L.map("map", { zoomControl: true, scrollWheelZoom: false }).fitBounds(bounds);
-  const sat = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 18, attribution: "Imagem: Esri, Maxar" }).addTo(map);
-  const ruas = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap" });
-  L.control.layers({ "Satélite": sat, "Mapa de ruas": ruas }, null, { position: "topleft" }).addTo(map);
-  L.control.scale({ imperial: false }).addTo(map);
-  map.on("click", () => map.scrollWheelZoom.enable());
-
-  const style = document.createElement("style"); style.textContent = ".leaflet-image-layer{image-rendering:pixelated}"; document.head.appendChild(style);
-  let opac = 0.85;
-  const uso = L.imageOverlay("img/uso/2025.png", bounds, { opacity: opac }).addTo(map);
-  const fogo = L.imageOverlay("img/mapas/fogo_frequencia.png", bounds, { opacity: opac });
-  ANOS.forEach(a => { const i = new Image(); i.src = `img/uso/${a}.png`; });
-
-  const get = u => fetch(u).then(r => r.json());
-  get("data/municipio.geojson").then(g => L.geoJSON(g, { style: { color: "#fff", weight: 2.5, fill: false, dashArray: "6 4" }, interactive: false }).addTo(map));
-  let ucs, solos, geo, rios;
-  get("data/ucs.geojson").then(g => {
-    ucs = L.geoJSON(g, { style: f => ({ color: f.properties.zona && f.properties.zona.includes("2") ? "#ffd54a" : "#00e5ff", weight: 2.5, fillOpacity: 0.05 }),
-      onEachFeature: (f, l) => l.bindPopup(`<b>${f.properties.nome}</b><br>${f.properties.categoria || ""}<br><small>${f.properties.ato || ""}</small>`) });
-    if ($("#cUcs").checked) ucs.addTo(map);
-  });
-  const PAL = ["#8c510a", "#d8b365", "#5ab4ac", "#01665e", "#c7eae5", "#f6e8c3", "#b2abd2", "#5e3c99", "#e08214", "#80cdc1"];
-  const SOLO = { LATOSSOLO: "#c0392b", NEOSSOLO: "#f4d03f", CAMBISSOLO: "#d68910", GLEISSOLO: "#2e86c1" };
-  const SOLO_TXT = { LATOSSOLO: "Latossolo: profundo, bom para lavoura", NEOSSOLO: "Neossolo: raso ou arenoso", CAMBISSOLO: "Cambissolo: pouco desenvolvido", GLEISSOLO: "Gleissolo: encharcado (veredas)" };
-  const layerToggle = (chk, url, make) => $(chk).addEventListener("change", async e => {
-    const cur = { "#cSolos": () => solos, "#cGeo": () => geo, "#cRios": () => rios }[chk]();
-    if (!e.target.checked) { if (cur) map.removeLayer(cur); legenda(); return; }
-    if (!cur) { const g = await get(url); const l = make(g); if (chk === "#cSolos") solos = l; if (chk === "#cGeo") geo = l; if (chk === "#cRios") rios = l; }
-    ({ "#cSolos": () => solos, "#cGeo": () => geo, "#cRios": () => rios }[chk]()).addTo(map); legenda();
-  });
-  const geoCor = {};
-  layerToggle("#cSolos", "data/pedologia.geojson", g => L.geoJSON(g, { style: f => ({ color: "#333", weight: .6, fillColor: SOLO[f.properties.ordem] || "#aaa", fillOpacity: .6 }), onEachFeature: (f, l) => l.bindPopup(`<b>${SOLO_TXT[f.properties.ordem] || f.properties.ordem}</b><br><small>${f.properties.legenda || ""}</small>`) }));
-  layerToggle("#cGeo", "data/geologia.geojson", g => L.geoJSON(g, { style: f => { const u = f.properties.nm_unidade; if (!geoCor[u]) geoCor[u] = PAL[Object.keys(geoCor).length % PAL.length]; return { color: "#333", weight: .6, fillColor: geoCor[u], fillOpacity: .6 }; }, onEachFeature: (f, l) => l.bindPopup(`<b>${f.properties.nm_unidade}</b><br><small>${f.properties.nm_tempo_g || ""}</small>`) }));
-  layerToggle("#cRios", "data/drenagem.geojson", g => L.geoJSON(g, { style: { color: "#4fc3f7", weight: 1.2 }, interactive: false }));
-  $("#cUcs").addEventListener("change", e => { if (ucs) e.target.checked ? ucs.addTo(map) : map.removeLayer(ucs); legenda(); });
-
-  let fundo = "uso";
-  document.querySelectorAll("input[name=fundo]").forEach(r => r.addEventListener("change", e => {
-    fundo = e.target.value; map.removeLayer(uso); map.removeLayer(fogo);
-    if (fundo === "uso") uso.addTo(map); if (fundo === "fogo") fogo.addTo(map); legenda();
-  }));
-  $("#opac").addEventListener("input", e => { opac = e.target.value / 100; uso.setOpacity(opac); fogo.setOpacity(opac); });
-
-  const U = D.uso_anual;
-  function setAno(a) {
-    $("#anoTxt").textContent = a; $("#ano").value = a; uso.setUrl(`img/uso/${a}.png`);
-    const i = U.anos.indexOf(+a);
-    const nat = NATIVAS.reduce((s, c) => s + U.classes[c][i], 0);
-    const agro = ["Pastagem", "Agricultura (inclui soja)", "Mosaico de usos"].reduce((s, c) => s + U.classes[c][i], 0);
-    $("#anoResumo").innerHTML = `<b>Em ${a}</b>, o município tinha:<br>🌳 <b>${fmt(nat)} km²</b> de vegetação nativa (${fmt(100 * nat / 3255.19, 1)}%)<br>🌾 <b>${fmt(agro)} km²</b> de lavoura e pasto (${fmt(100 * agro / 3255.19, 1)}%)<br>🫘 <b>${fmt(U.soja[i])} km²</b> de soja`;
-    if (window._pizza) window._pizza(+a);
-  }
-  $("#ano").addEventListener("input", e => setAno(e.target.value));
-  let timer = null;
-  $("#play").addEventListener("click", () => {
-    if (timer) { clearInterval(timer); timer = null; $("#play").textContent = "▶"; return; }
-    if (fundo !== "uso") document.querySelector("input[name=fundo][value=uso]").click();
-    let a = +$("#ano").value; if (a >= 2025) a = 1984;
-    $("#play").textContent = "❚❚";
-    timer = setInterval(() => { a++; setAno(a); if (a >= 2025) { clearInterval(timer); timer = null; $("#play").textContent = "▶"; } }, 450);
-  });
-
-  let legFogo = null; fetch("img/mapas/fogo_frequencia_legenda.json").then(r => r.json()).then(j => { legFogo = j; legenda(); });
-  function legenda() {
-    let h = "";
-    if (fundo === "uso") h += `<b>Uso da terra</b>` + LEG_MAPA.map(([c, t]) => `<div><i style="background:${c}"></i>${t}</div>`).join("");
-    if (fundo === "fogo" && legFogo) h += `<b>Quantos anos queimou (1985–2025)</b>` + legFogo.classes.map(c => `<div><i style="background:${c.cor}"></i>${c.classe} ${c.classe === "1" ? "ano" : "anos"}</div>`).join("") + `<div><i style="background:transparent"></i>sem cor = não queimou</div>`;
-    if ($("#cUcs").checked) h += `<b style="margin-top:6px">Áreas protegidas</b><div><i style="background:#00e5ff"></i>Parques (proteção integral)</div><div><i style="background:#ffd54a"></i>RDS (uso sustentável)</div>`;
-    if ($("#cSolos").checked) h += `<b style="margin-top:6px">Solos</b>` + Object.entries(SOLO).map(([k, c]) => `<div><i style="background:${c}"></i>${SOLO_TXT[k]}</div>`).join("");
-    if ($("#cGeo").checked) h += `<b style="margin-top:6px">Geologia</b>` + Object.entries(geoCor).map(([k, c]) => `<div><i style="background:${c}"></i>${k}</div>`).join("");
-    $("#legenda").innerHTML = h;
-  }
-  setAno(2025); legenda();
 }
 
 // ---------- uso da terra

@@ -14,7 +14,7 @@
 <header class="topo">
   <a class="marca" href="#inicio">Chapada Gaúcha <span>1985–2025</span></a>
   <nav>
-    <a href="#mapa">Mapa</a>
+    <a href="#mapa">Atlas</a>
     <a href="#uso">Uso da terra</a>
     <a href="#transicoes">Mudanças</a>
     <a href="#fogo">Fogo</a>
@@ -38,34 +38,46 @@
   <div class="kpis" id="kpis"></div>
 </section>
 
-<section id="mapa" class="bloco">
-  <h2>Explore o mapa</h2>
-  <p class="intro">Arraste a barra de anos ou aperte ▶ para ver o Cerrado virar lavoura e pasto, ano a ano. Ligue e desligue as camadas no painel ao lado.</p>
+<section id="mapa" class="atlas">
+  <div class="atlas-cab">
+    <h2>Atlas interativo</h2>
+    <div class="abas" role="tablist">
+      <button data-modo="uso" class="ativa">🌳 Uso da terra</button>
+      <button data-modo="fogo">🔥 Fogo</button>
+      <button data-modo="chuva">🌧️ Chuva</button>
+      <button data-modo="relevo">⛰️ Relevo e solos</button>
+      <button data-modo="protecao">🛡️ Áreas protegidas</button>
+    </div>
+  </div>
   <div class="mapa-grid">
-    <div id="map"></div>
-    <aside class="mapa-painel">
-      <div class="ano-ctrl">
+    <div class="mapa-wrap">
+      <div id="map"></div>
+      <div class="ano-ctrl" id="anoCtrl">
         <button id="play" aria-label="Animar os anos">▶</button>
         <input type="range" id="ano" min="1985" max="2025" value="2025" step="1" aria-label="Ano">
         <output id="anoTxt">2025</output>
+        <button id="media" class="pill" hidden>Média 1991–2020</button>
       </div>
-      <div class="camadas">
-        <label><input type="radio" name="fundo" value="uso" checked> Uso da terra (MapBiomas)</label>
-        <label><input type="radio" name="fundo" value="fogo"> Quantas vezes queimou (1985–2025)</label>
-        <label><input type="radio" name="fundo" value="nada"> Só a foto de satélite</label>
-        <hr>
-        <label><input type="checkbox" id="cUcs" checked> Áreas protegidas (parques e RDS)</label>
-        <label><input type="checkbox" id="cSolos"> Solos (IBGE)</label>
-        <label><input type="checkbox" id="cGeo"> Geologia (IBGE)</label>
-        <label><input type="checkbox" id="cRios"> Rios e córregos</label>
-        <label class="opac">Transparência <input type="range" id="opac" min="0" max="100" value="85"></label>
-      </div>
-      <div id="legenda" class="legenda"></div>
+      <div id="clique" class="clique">Clique no mapa para ver o que há em cada lugar.</div>
+    </div>
+    <aside class="mapa-painel">
+      <h3 id="modoTit"></h3>
+      <p id="modoTxt" class="modo-txt"></p>
+      <div id="graMapa" class="graf-mapa"></div>
       <div id="anoResumo" class="ano-resumo"></div>
+      <details class="camadas" open><summary>Camadas e legenda</summary>
+        <div id="extras"></div>
+        <label><input type="checkbox" id="cUcs" checked> Limites das áreas protegidas</label>
+        <label><input type="checkbox" id="cRios"> Rios e córregos</label>
+        <label class="opac">Transparência <input type="range" id="opac" min="20" max="100" value="85"></label>
+        <div id="legenda" class="legenda"></div>
+      </details>
     </aside>
   </div>
 </section>
 
+<section id="lugar" class="bloco"><h2></h2><div class="txt"></div></section>
+<h2 class="painel-tit">Painéis detalhados</h2>
 <section id="uso" class="bloco"><div class="cab"><h2></h2><div class="filtro"><label>Área: <select id="zonaUso"></select></label></div></div>
   <div class="txt"></div><p class="como"></p>
   <div class="graf g-alto" id="gUso"></div>
@@ -125,5 +137,6 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 <script src="js/app.js"></script>
+<script src="js/atlas.js"></script>
 </body>
 </html>
