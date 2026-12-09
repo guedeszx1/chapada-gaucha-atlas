@@ -78,8 +78,7 @@ function kpis(D) {
     [fmt(n(nk({ ind: "Chuva média anual" }).valor)) + " mm", "de chuva por ano, em média (1991–2020)"],
     ["+" + fmt(n(nk({ ind: "Tendência de temperatura" }).valor), 2) + " °C", "por década: a região está esquentando"],
   ];
-  const ik = ["arvore", "mapa", "grao", "fogo", "chuva", "termometro"];
-  $("#kpis").innerHTML = k.map(([v, t, c], i) => `<div class="kpi ${c || ""}"><span class="kpi-ic">${ic(ik[i])}</span><b>${v}</b><span>${t}</span></div>`).join("");
+  $("#kpis").innerHTML = k.map(([v, t, c]) => `<div class="kpi ${c || ""}"><b>${v}</b><span>${t}</span></div>`).join("");
 }
 
 // ---------- uso da terra

@@ -3,7 +3,7 @@ function diagnostico(D, gp) {
   const mapa = document.querySelector(".gp-mapa");
   mapa.insertAdjacentHTML("beforeend", `<button class="gp-diag-btn" id="abreDiag">${ic("ok")}<span>Diagnóstico</span></button>`);
   document.body.insertAdjacentHTML("beforeend", `<div class="diag" id="diag" hidden role="dialog" aria-label="Diagnóstico ambiental">
-    <div class="diag-caixa"><div class="diag-cab"><div><p class="sobre">Diagnóstico ambiental · 1985–2025</p><h2>O que mudou, quando, onde e por quê</h2></div>
+    <div class="diag-caixa"><div class="diag-cab"><h2>Diagnóstico, 1985–2025: o que mudou, quando, onde e por quê</h2>
       <nav class="diag-nav">${[["d1", "O que mudou"], ["d2", "Quando"], ["d3", "Onde e por quê"], ["d4", "O fogo"], ["d5", "O que isso implica"], ["d6", "Limites"]].map(([i, t]) => `<a href="#${i}">${t}</a>`).join("")}</nav>
       <button class="diag-fechar" id="fechaDiag" aria-label="Fechar">×</button></div>
       <div class="diag-corpo" id="diagCorpo"></div></div></div>`);
