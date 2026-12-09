@@ -140,3 +140,21 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:30px 20px 5
 .dev-acad .ic{flex:none;color:#b8860b;margin-top:3px}
 @media (max-width:700px){.dev-hero{padding:44px 18px 110px}.dev-grade{grid-template-columns:1fr}.dev-card{padding:20px}.dev-av{width:66px;height:66px;font-size:1.5rem}.dev-card h2{font-size:1.6rem}}
 main.dev{max-width:none;width:100%;margin:0;padding:0 0 60px}
+/* botões e links da página Desenvolvimento */
+.dev-links{display:flex;gap:10px;flex-wrap:wrap;margin:0}
+.dev-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;font-weight:600;font-size:.93rem;text-decoration:none;color:#fff;border:1.5px solid transparent;transition:transform .15s,box-shadow .15s,background .15s;filter:none}
+.dev-btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.15);filter:none}
+.dev-btn:focus-visible{outline:3px solid #f5d98b;outline-offset:2px}
+.dev-btn .ic{width:1.15em;height:1.15em;flex:none}
+.dev-btn .dev-ext .ic{width:.85em;height:.85em;opacity:.75}
+.dev-btn.b-li{background:#0a66c2}.dev-btn.b-li:hover{background:#004182}
+.dev-btn.b-gh{background:#24292f}.dev-btn.b-gh:hover{background:#000}
+.dev-btn.b-lt{background:var(--terra)}.dev-btn.b-lt:hover{background:#946a1c}
+.dev-btn.b-sec,.dev-c2 .dev-btn.b-sec{background:#fff;color:var(--verde);border-color:var(--verde)}
+.dev-btn.b-sec:hover{background:#e7efe6}
+.dev-nota a{color:var(--verde);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;word-break:break-all}
+.dev-nota a:hover{color:#123f27}
+@media (max-width:700px){.dev-links{flex-direction:column}.dev-btn{justify-content:center}}
+.dev-card{display:flex;flex-direction:column}
+.dev-card .dev-links{margin-top:auto;gap:8px}
+.dev-btn{padding:0 13px;font-size:.9rem;gap:7px}
