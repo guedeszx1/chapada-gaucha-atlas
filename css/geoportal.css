@@ -74,3 +74,4 @@ body.gp{height:100vh;overflow:hidden;display:flex;flex-direction:column}
 .secao{scroll-margin-top:130px}
 .nav-pag{overflow-x:auto;scrollbar-width:none;max-width:100%}
 @media (max-width:860px){body.gp .topo{flex-direction:row;align-items:center;gap:10px}body.gp .marca span:last-child{display:none}}
+@media (max-width:860px){.gp-botoes-mob{right:auto;left:56px;top:10px}}
