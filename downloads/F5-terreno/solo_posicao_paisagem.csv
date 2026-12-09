@@ -1,0 +1,13 @@
+posicao_paisagem;ordem_solo;area_km2;pct_na_posicao;pct_no_municipio;area_total_posicao_km2;area_total_municipio_km2
+Fundo de vale / patamar baixo (alt < 700 m, decliv < 8%);NEOSSOLO;773.856;45.92;23.77;1685.295;3255.189
+Fundo de vale / patamar baixo (alt < 700 m, decliv < 8%);LATOSSOLO;643.594;38.19;19.77;1685.295;3255.189
+Fundo de vale / patamar baixo (alt < 700 m, decliv < 8%);CAMBISSOLO;168.205;9.98;5.17;1685.295;3255.189
+Fundo de vale / patamar baixo (alt < 700 m, decliv < 8%);GLEISSOLO;99.64;5.91;3.06;1685.295;3255.189
+Topo de chapada (alt >= 700 m, decliv < 8%);NEOSSOLO;520.329;47.43;15.98;1096.935;3255.189
+Topo de chapada (alt >= 700 m, decliv < 8%);LATOSSOLO;459.975;41.93;14.13;1096.935;3255.189
+Topo de chapada (alt >= 700 m, decliv < 8%);GLEISSOLO;66.033;6.02;2.03;1096.935;3255.189
+Topo de chapada (alt >= 700 m, decliv < 8%);CAMBISSOLO;50.598;4.61;1.55;1096.935;3255.189
+Vertente (decliv >= 8%);CAMBISSOLO;299.216;63.26;9.19;472.959;3255.189
+Vertente (decliv >= 8%);NEOSSOLO;92.317;19.52;2.84;472.959;3255.189
+Vertente (decliv >= 8%);LATOSSOLO;60.637;12.82;1.86;472.959;3255.189
+Vertente (decliv >= 8%);GLEISSOLO;20.788;4.4;0.64;472.959;3255.189

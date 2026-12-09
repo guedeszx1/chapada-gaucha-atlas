@@ -1,0 +1,65 @@
+﻿zona;posicao;ordem_solo;area_km2;pct_da_posicao_na_zona
+Z1_PI;Topo de chapada;CAMBISSOLO;2,14;1,38
+Z1_PI;Topo de chapada;GLEISSOLO;39,89;25,73
+Z1_PI;Topo de chapada;LATOSSOLO;28,38;18,31
+Z1_PI;Topo de chapada;NEOSSOLO;84,59;54,58
+Z1_PI;Vertente;CAMBISSOLO;29,82;53,04
+Z1_PI;Vertente;GLEISSOLO;4,62;8,22
+Z1_PI;Vertente;LATOSSOLO;1,93;3,43
+Z1_PI;Vertente;NEOSSOLO;19,85;35,31
+Z1_PI;Fundo de vale / patamar baixo;CAMBISSOLO;14,21;24,15
+Z1_PI;Fundo de vale / patamar baixo;GLEISSOLO;0,36;0,61
+Z1_PI;Fundo de vale / patamar baixo;NEOSSOLO;44,26;75,24
+Z2_US;Vertente;CAMBISSOLO;0,03;0,16
+Z2_US;Vertente;GLEISSOLO;1,12;5,89
+Z2_US;Vertente;LATOSSOLO;6,8;35,63
+Z2_US;Vertente;NEOSSOLO;11,14;58,32
+Z2_US;Fundo de vale / patamar baixo;CAMBISSOLO;0,09;0,02
+Z2_US;Fundo de vale / patamar baixo;GLEISSOLO;25,97;4,82
+Z2_US;Fundo de vale / patamar baixo;LATOSSOLO;286,8;53,22
+Z2_US;Fundo de vale / patamar baixo;NEOSSOLO;226,02;41,94
+Z3_APP;Topo de chapada;CAMBISSOLO;2,44;6,4
+Z3_APP;Topo de chapada;GLEISSOLO;26,14;68,44
+Z3_APP;Topo de chapada;LATOSSOLO;1,67;4,38
+Z3_APP;Topo de chapada;NEOSSOLO;7,94;20,77
+Z3_APP;Vertente;CAMBISSOLO;6,97;25,59
+Z3_APP;Vertente;GLEISSOLO;15,04;55,25
+Z3_APP;Vertente;LATOSSOLO;2,55;9,37
+Z3_APP;Vertente;NEOSSOLO;2,66;9,78
+Z3_APP;Fundo de vale / patamar baixo;CAMBISSOLO;8,39;7,99
+Z3_APP;Fundo de vale / patamar baixo;GLEISSOLO;73,31;69,86
+Z3_APP;Fundo de vale / patamar baixo;LATOSSOLO;8,26;7,87
+Z3_APP;Fundo de vale / patamar baixo;NEOSSOLO;14,99;14,28
+Z4_SP;Topo de chapada;CAMBISSOLO;46,01;5,09
+Z4_SP;Topo de chapada;LATOSSOLO;429,93;47,57
+Z4_SP;Topo de chapada;NEOSSOLO;427,8;47,34
+Z4_SP;Vertente;CAMBISSOLO;262,4;70,84
+Z4_SP;Vertente;LATOSSOLO;49,36;13,32
+Z4_SP;Vertente;NEOSSOLO;58,67;15,84
+Z4_SP;Fundo de vale / patamar baixo;CAMBISSOLO;145,52;14,81
+Z4_SP;Fundo de vale / patamar baixo;LATOSSOLO;348,53;35,47
+Z4_SP;Fundo de vale / patamar baixo;NEOSSOLO;488,58;49,72
+PARNA Grande Sertão Veredas;Topo de chapada;GLEISSOLO;39,89;31,97
+PARNA Grande Sertão Veredas;Topo de chapada;LATOSSOLO;0,38;0,3
+PARNA Grande Sertão Veredas;Topo de chapada;NEOSSOLO;84,5;67,73
+PARNA Grande Sertão Veredas;Vertente;CAMBISSOLO;0,0;0,04
+PARNA Grande Sertão Veredas;Vertente;GLEISSOLO;4,62;46,45
+PARNA Grande Sertão Veredas;Vertente;LATOSSOLO;0,13;1,28
+PARNA Grande Sertão Veredas;Vertente;NEOSSOLO;5,2;52,24
+PARNA Grande Sertão Veredas;Fundo de vale / patamar baixo;GLEISSOLO;0,36;100,0
+Parque Estadual da Serra das Araras;Topo de chapada;CAMBISSOLO;2,14;7,08
+Parque Estadual da Serra das Araras;Topo de chapada;LATOSSOLO;28,0;92,62
+Parque Estadual da Serra das Araras;Topo de chapada;NEOSSOLO;0,09;0,3
+Parque Estadual da Serra das Araras;Vertente;CAMBISSOLO;29,81;64,44
+Parque Estadual da Serra das Araras;Vertente;LATOSSOLO;1,8;3,89
+Parque Estadual da Serra das Araras;Vertente;NEOSSOLO;14,65;31,67
+Parque Estadual da Serra das Araras;Fundo de vale / patamar baixo;CAMBISSOLO;14,21;24,3
+Parque Estadual da Serra das Araras;Fundo de vale / patamar baixo;NEOSSOLO;44,26;75,7
+RDS Veredas do Acari;Vertente;CAMBISSOLO;0,03;0,16
+RDS Veredas do Acari;Vertente;GLEISSOLO;1,12;5,89
+RDS Veredas do Acari;Vertente;LATOSSOLO;6,8;35,63
+RDS Veredas do Acari;Vertente;NEOSSOLO;11,14;58,32
+RDS Veredas do Acari;Fundo de vale / patamar baixo;CAMBISSOLO;0,09;0,02
+RDS Veredas do Acari;Fundo de vale / patamar baixo;GLEISSOLO;25,97;4,82
+RDS Veredas do Acari;Fundo de vale / patamar baixo;LATOSSOLO;286,8;53,22
+RDS Veredas do Acari;Fundo de vale / patamar baixo;NEOSSOLO;226,02;41,94

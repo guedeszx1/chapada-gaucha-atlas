@@ -1,0 +1,183 @@
+﻿zona;ano;status;pct_area_queimada;km2_queimada
+Z1_PI;2000;incompleto;;
+Z1_PI;2001;completo;9,171;24,69
+Z1_PI;2002;completo;8,772;23,61
+Z1_PI;2003;completo;24,88;66,97
+Z1_PI;2004;completo;1,037;2,79
+Z1_PI;2005;completo;8,533;22,97
+Z1_PI;2006;completo;0,0;0,0
+Z1_PI;2007;completo;21,93;59,03
+Z1_PI;2008;completo;0,319;0,86
+Z1_PI;2009;completo;0,0;0,0
+Z1_PI;2010;completo;2,552;6,87
+Z1_PI;2011;completo;4,306;11,59
+Z1_PI;2012;completo;0,0;0,0
+Z1_PI;2013;completo;0,0;0,0
+Z1_PI;2014;completo;0,0;0,0
+Z1_PI;2015;completo;0,0;0,0
+Z1_PI;2016;completo;0,08;0,21
+Z1_PI;2017;completo;2,951;7,94
+Z1_PI;2018;completo;0,0;0,0
+Z1_PI;2019;completo;0,558;1,5
+Z1_PI;2020;completo;0,0;0,0
+Z1_PI;2021;completo;4,306;11,59
+Z1_PI;2022;completo;0,159;0,43
+Z1_PI;2023;incompleto;;
+Z1_PI;2024;incompleto;;
+Z1_PI;2025;incompleto;;
+Z2_US;2000;incompleto;;
+Z2_US;2001;completo;22,868;128,37
+Z2_US;2002;completo;11,243;63,11
+Z2_US;2003;completo;32,352;181,6
+Z2_US;2004;completo;23,059;129,44
+Z2_US;2005;completo;8,795;49,37
+Z2_US;2006;completo;3,709;20,82
+Z2_US;2007;completo;27,036;151,76
+Z2_US;2008;completo;7,457;41,86
+Z2_US;2009;completo;0,727;4,08
+Z2_US;2010;completo;7,266;40,79
+Z2_US;2011;completo;6,157;34,56
+Z2_US;2012;completo;3,289;18,46
+Z2_US;2013;completo;0,0;0,0
+Z2_US;2014;completo;2,141;12,02
+Z2_US;2015;completo;2,294;12,88
+Z2_US;2016;completo;0,382;2,15
+Z2_US;2017;completo;1,874;10,52
+Z2_US;2018;completo;2,486;13,95
+Z2_US;2019;completo;1,262;7,08
+Z2_US;2020;completo;13,728;77,06
+Z2_US;2021;completo;2,753;15,46
+Z2_US;2022;completo;1,912;10,73
+Z2_US;2023;incompleto;;
+Z2_US;2024;incompleto;;
+Z2_US;2025;incompleto;;
+Z3_APP;2000;incompleto;;
+Z3_APP;2001;completo;2,185;3,65
+Z3_APP;2002;completo;4,499;7,51
+Z3_APP;2003;completo;4,884;8,16
+Z3_APP;2004;completo;7,326;12,24
+Z3_APP;2005;completo;5,27;8,8
+Z3_APP;2006;completo;5,913;9,87
+Z3_APP;2007;completo;7,712;12,88
+Z3_APP;2008;completo;5,913;9,87
+Z3_APP;2009;completo;3,342;5,58
+Z3_APP;2010;completo;2,442;4,08
+Z3_APP;2011;completo;10,026;16,74
+Z3_APP;2012;completo;1,799;3,01
+Z3_APP;2013;completo;2,185;3,65
+Z3_APP;2014;completo;4,756;7,94
+Z3_APP;2015;completo;5,913;9,87
+Z3_APP;2016;completo;1,928;3,22
+Z3_APP;2017;completo;4,37;7,3
+Z3_APP;2018;completo;0,0;0,0
+Z3_APP;2019;completo;3,342;5,58
+Z3_APP;2020;completo;0,9;1,5
+Z3_APP;2021;completo;2,057;3,43
+Z3_APP;2022;completo;1,028;1,72
+Z3_APP;2023;incompleto;;
+Z3_APP;2024;incompleto;;
+Z3_APP;2025;incompleto;;
+Z4_SP;2000;incompleto;;
+Z4_SP;2001;completo;7,021;159,28
+Z4_SP;2002;completo;7,541;171,08
+Z4_SP;2003;completo;11,505;261,02
+Z4_SP;2004;completo;13,142;298,16
+Z4_SP;2005;completo;7,2;163,36
+Z4_SP;2006;completo;3,87;87,8
+Z4_SP;2007;completo;16,965;384,88
+Z4_SP;2008;completo;7,162;162,5
+Z4_SP;2009;completo;2,526;57,31
+Z4_SP;2010;completo;3,747;85,0
+Z4_SP;2011;completo;9,689;219,81
+Z4_SP;2012;completo;2,545;57,74
+Z4_SP;2013;completo;0,672;15,24
+Z4_SP;2014;completo;4,419;100,25
+Z4_SP;2015;completo;3,983;90,37
+Z4_SP;2016;completo;1,079;24,47
+Z4_SP;2017;completo;2,11;47,87
+Z4_SP;2018;completo;0,35;7,94
+Z4_SP;2019;completo;5,611;127,29
+Z4_SP;2020;completo;1,448;32,84
+Z4_SP;2021;completo;4,39;99,6
+Z4_SP;2022;completo;0,88;19,96
+Z4_SP;2023;incompleto;;
+Z4_SP;2024;incompleto;;
+Z4_SP;2025;incompleto;;
+PARNA Grande Sertão Veredas;2000;incompleto;;
+PARNA Grande Sertão Veredas;2001;completo;16,693;22,54
+PARNA Grande Sertão Veredas;2002;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2003;completo;47,695;64,4
+PARNA Grande Sertão Veredas;2004;completo;0,159;0,21
+PARNA Grande Sertão Veredas;2005;completo;0,477;0,64
+PARNA Grande Sertão Veredas;2006;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2007;completo;29,094;39,28
+PARNA Grande Sertão Veredas;2008;completo;0,636;0,86
+PARNA Grande Sertão Veredas;2009;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2010;completo;2,385;3,22
+PARNA Grande Sertão Veredas;2011;completo;8,585;11,59
+PARNA Grande Sertão Veredas;2012;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2013;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2014;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2015;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2016;completo;0,159;0,21
+PARNA Grande Sertão Veredas;2017;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2018;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2019;completo;1,113;1,5
+PARNA Grande Sertão Veredas;2020;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2021;completo;0,159;0,21
+PARNA Grande Sertão Veredas;2022;completo;0,0;0,0
+PARNA Grande Sertão Veredas;2023;incompleto;;
+PARNA Grande Sertão Veredas;2024;incompleto;;
+PARNA Grande Sertão Veredas;2025;incompleto;;
+Parque Estadual da Serra das Araras;2000;incompleto;;
+Parque Estadual da Serra das Araras;2001;completo;1,6;2,15
+Parque Estadual da Serra das Araras;2002;completo;17,6;23,61
+Parque Estadual da Serra das Araras;2003;completo;1,92;2,58
+Parque Estadual da Serra das Araras;2004;completo;1,92;2,58
+Parque Estadual da Serra das Araras;2005;completo;16,64;22,32
+Parque Estadual da Serra das Araras;2006;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2007;completo;14,72;19,75
+Parque Estadual da Serra das Araras;2008;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2009;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2010;completo;2,72;3,65
+Parque Estadual da Serra das Araras;2011;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2012;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2013;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2014;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2015;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2016;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2017;completo;5,92;7,94
+Parque Estadual da Serra das Araras;2018;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2019;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2020;completo;0,0;0,0
+Parque Estadual da Serra das Araras;2021;completo;8,48;11,38
+Parque Estadual da Serra das Araras;2022;completo;0,32;0,43
+Parque Estadual da Serra das Araras;2023;incompleto;;
+Parque Estadual da Serra das Araras;2024;incompleto;;
+Parque Estadual da Serra das Araras;2025;incompleto;;
+RDS Veredas do Acari;2000;incompleto;;
+RDS Veredas do Acari;2001;completo;22,868;128,37
+RDS Veredas do Acari;2002;completo;11,243;63,11
+RDS Veredas do Acari;2003;completo;32,352;181,6
+RDS Veredas do Acari;2004;completo;23,059;129,44
+RDS Veredas do Acari;2005;completo;8,795;49,37
+RDS Veredas do Acari;2006;completo;3,709;20,82
+RDS Veredas do Acari;2007;completo;27,036;151,76
+RDS Veredas do Acari;2008;completo;7,457;41,86
+RDS Veredas do Acari;2009;completo;0,727;4,08
+RDS Veredas do Acari;2010;completo;7,266;40,79
+RDS Veredas do Acari;2011;completo;6,157;34,56
+RDS Veredas do Acari;2012;completo;3,289;18,46
+RDS Veredas do Acari;2013;completo;0,0;0,0
+RDS Veredas do Acari;2014;completo;2,141;12,02
+RDS Veredas do Acari;2015;completo;2,294;12,88
+RDS Veredas do Acari;2016;completo;0,382;2,15
+RDS Veredas do Acari;2017;completo;1,874;10,52
+RDS Veredas do Acari;2018;completo;2,486;13,95
+RDS Veredas do Acari;2019;completo;1,262;7,08
+RDS Veredas do Acari;2020;completo;13,728;77,06
+RDS Veredas do Acari;2021;completo;2,753;15,46
+RDS Veredas do Acari;2022;completo;1,912;10,73
+RDS Veredas do Acari;2023;incompleto;;
+RDS Veredas do Acari;2024;incompleto;;
+RDS Veredas do Acari;2025;incompleto;;

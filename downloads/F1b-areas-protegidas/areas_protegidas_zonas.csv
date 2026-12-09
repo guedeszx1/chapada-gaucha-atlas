@@ -1,0 +1,6 @@
+ordem;zona;area_km2;pct_mun;observacao
+1;Zona 1 — UC de Proteção Integral;270.046;8.3;PARNA Grande Sertão Veredas (135,087 km²) + PE Serra das Araras (134,960 km²)
+2;Zona 2 — UC de Uso Sustentável;558.009;17.14;RDS Veredas do Acari (558,009 km²). RPPN Aldeia sem polígono público oficial (só ponto no CNUC).
+3;Zona 3 — APP (fora de UCs);170.341;5.23;Rios 30 m (BHO) + nascentes 50 m + veredas/Gleissolos 50 m + decliv >45° + bordas de chapada 100 m.
+4;Zona 4 — Sem proteção;2256.793;69.33;Restante do município fora das zonas 1 a 3. Reserva Legal (CAR) não incluída: dado autodeclarado.
+99;Total do município;3255.189;100.0;Chapada Gaúcha (IBGE 3116159), Albers SIRGAS 2000.

@@ -1,0 +1,8 @@
+zona;feicoes;area_km2_albers;area_oficial_km2;fonte_oficial;diferenca_pct
+Município (Chapada Gaúcha);1;3255.189;3255.189;IBGE, malha municipal 2025 (AREA_KM2);+0.000
+PARNA Grande Sertão Veredas (total);1;2308.527;2308.533;ICMBio, limiteucsfederais_a (areahaalb 230.853,29 ha);-0.000
+Dentro do PARNA (Chapada Gaúcha);1;135.087;;sem área oficial (derivada);
+Fora do PARNA (Chapada Gaúcha);1;3120.103;;sem área oficial (derivada);
+Município (Formoso);1;3686.004;3686.004;IBGE, malha municipal 2025 (AREA_KM2);+0.000
+Dentro do PARNA (Formoso);1;946.136;;sem área oficial (derivada);
+Fora do PARNA (Formoso);1;2739.868;;sem área oficial (derivada);

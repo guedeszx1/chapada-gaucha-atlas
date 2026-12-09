@@ -1,0 +1,267 @@
+{
+ "titulo": "Da vereda à soja",
+ "subtitulo": "Diagnóstico ambiental de Chapada Gaúcha (MG), 1985–2025",
+ "pergunta": "O que mudou na paisagem de Chapada Gaúcha desde 1985, quando, onde e por quê? E o Parque Nacional Grande Sertão Veredas fez diferença?",
+ "resumo": [
+  "Entre 1985 e 2025, Chapada Gaúcha perdeu 598 km² de vegetação nativa.",
+  "Em 1985, a vegetação nativa cobria 96% do município. Em 2025, cobria 77,6%.",
+  "A soja apareceu em 1986 e chegou a 293 km² em 2025. A lavoura se concentrou no topo plano da chapada.",
+  "Quase toda a perda (cerca de 92%) aconteceu fora das áreas protegidas. Dentro delas, a vegetação ficou estável.",
+  "O fogo é comum: 40,2% do município queimou ao menos uma vez entre 2000 e 2025."
+ ],
+ "secoes": {
+  "lugar": {
+   "titulo": "Onde fica",
+   "texto": [
+    "Chapada Gaúcha fica em Minas Gerais, na região do Cerrado. O município tem 3.255 km². A paisagem tem chapadas, que são terras altas e planas, vales e áreas úmidas chamadas veredas.",
+    "O Cerrado é o tipo de vegetação do Brasil central. Tem árvores baixas e tortas, campos e matas. Vereda é uma área úmida, com água perto da superfície e campos, onde nascem riachos.",
+    "Por volta de 1976, chegaram ao local as primeiras 10 famílias vindas do Sul do país. O município foi criado em 1995. O Parque Nacional Grande Sertão Veredas foi criado em 1989 e ampliado em 2004."
+   ],
+   "como_ler": "Use o mapa para ver a área do município e onde ficam as áreas protegidas."
+  },
+  "uso": {
+   "titulo": "Como a terra foi usada",
+   "texto": [
+    "Em 1985, 96% do município era coberto por vegetação nativa, ou seja, o Cerrado original.",
+    "Em 2025, esse número caiu para 77,6%. Foram 598 km² a menos de vegetação nativa. A maior perda foi na savana, um tipo de Cerrado com árvores espalhadas: de 2.535 km² para 2.074 km².",
+    "A agropecuária, que junta lavoura e pasto, cresceu de 113 km² para 710 km². A soja começou a aparecer em 1986 e chegou a 293 km² em 2025, cerca de 9% do município."
+   ],
+   "como_ler": "Cada cor do mapa é um tipo de uso da terra; compare 1985 com 2025 para ver o que mudou."
+  },
+  "transicoes": {
+   "titulo": "Quando a mudança aconteceu",
+   "texto": [
+    "A perda de vegetação nativa não foi igual em todos os anos. De 1985 a 1989, o Cerrado perdeu cerca de 20 km² por ano. De 1989 a 2004, cerca de 9 km² por ano. Depois de 2004, cerca de 18 km² por ano.",
+    "A soja teve duas ondas. Chegou a um pico de 74 km² em 1997, caiu até 2006 e voltou a crescer depois de 2009.",
+    "Entre 2018 e 2021, a soja parece ter subido de 62 km² para 234 km². Mas quase todo esse aumento veio de lavouras que já existiam e mudaram de tipo."
+   ],
+   "como_ler": "O número em km² por ano mostra o ritmo: quanto maior, mais Cerrado virou outro uso a cada ano."
+  },
+  "fogo": {
+   "titulo": "O fogo",
+   "texto": [
+    "O fogo é comum na região. Entre 2000 e 2025, 40,2% do município queimou ao menos uma vez, medido por satélite com imagens de 30 metros. Com outro satélite, de imagens mais grossas, o número chega a 57,6%. A diferença vem do método.",
+    "O fogo aparece mais em setembro e outubro, no fim da seca. Nesses dois meses ocorreram 86% da área queimada. O maior ano foi 2007, com 18,6% do município queimado.",
+    "Entre 2001 e 2022, a média anual de área queimada foi de 5,36% nas áreas sem proteção e 4,07% nas áreas de proteção integral."
+   ],
+   "como_ler": "A porcentagem mostra a parte da área que queimou em cada ano; quanto maior, mais fogo."
+  },
+  "clima": {
+   "titulo": "O clima",
+   "texto": [
+    "A chuva média é de 1.229,5 mm por ano. A temperatura média é de 23,8 °C. Esses números são de 1991 a 2020.",
+    "Entre 1985 e 2025, a temperatura subiu cerca de 0,35 °C a cada dez anos. A chuva também caiu, cerca de 65 mm a cada dez anos.",
+    "O ano mais seco foi 2015, com 718 mm de chuva. Ele também foi o mais quente da série. 2023 veio em seguida, com 804 mm.",
+    "Ano a ano, a chuva e a temperatura quase não explicam a área queimada. A relação é praticamente zero."
+   ],
+   "como_ler": "A anomalia de chuva mostra quanto cada ano ficou acima ou abaixo da média: acima de zero, mais chuva; abaixo de zero, menos."
+  },
+  "terreno": {
+   "titulo": "O terreno",
+   "texto": [
+    "Cerca de 85,5% do município tem relevo plano ou quase plano, com inclinação de até 8%.",
+    "O topo da chapada, com altitude de 700 metros ou mais e pouca inclinação, cobre 33,7% do município. Nele, a maior parte da terra tem latossolos, solos profundos e bem drenados.",
+    "A lavoura ficou no topo. Em 2025, 97,5% da agricultura do município estava lá. Em 1985, eram 85,2%. Terreno plano e solo profundo facilitam o uso de máquinas na soja."
+   ],
+   "como_ler": "O mapa de altitude mostra o topo plano, onde a lavoura se concentrou, e as encostas, onde quase não há lavoura."
+  },
+  "protecao": {
+   "titulo": "As áreas protegidas fizeram diferença?",
+   "texto": [
+    "Em parte. Nas áreas de proteção integral, que juntas somam 270 km² (8,3% do município), a vegetação nativa ficou estável: 263 km² em 1985 e 267 km² em 2025.",
+    "Fora dessas áreas, a perda foi grande: cerca de 92% de toda a perda de vegetação nativa do município aconteceu na área sem proteção. A perda também acelerou depois de 2004.",
+    "Segundo o Plano de Manejo do parque, quase toda a parte do parque no município já estava protegida antes de 2004. Esse ponto ainda precisa ser confirmado.",
+    "O que os dados NÃO provam: que o parque causou a estabilidade. As áreas protegidas ficam em outro tipo de terreno, nos vales e veredas, e não no topo onde está a soja. A comparação também reflete o lugar."
+   ],
+   "como_ler": "Compare as áreas protegidas com as sem proteção: a diferença mostra o que aconteceu em cada tipo de área, não a causa."
+  },
+  "conclusao": {
+   "titulo": "Conclusão",
+   "texto": [
+    "Entre 1985 e 2025, Chapada Gaúcha trocou grande parte do Cerrado nativo por lavoura e pasto. A soja foi para o topo plano da chapada, onde o terreno é mais fácil de usar com máquinas.",
+    "As áreas protegidas mantiveram a vegetação dentro delas. Mas cobrem só 8% do município, e a maior parte da perda aconteceu fora delas.",
+    "Com o clima mais quente e seco, a época de fogo tende a ficar mais forte. As veredas são áreas frágeis e queimam mais. Cuidar das propriedades é tão importante quanto proteger o parque.",
+    "A comunidade quilombola de Buraquinhos foi certificada em 2008, mas ainda não tem seu território delimitado. A pressão sobre as áreas tradicionais também faz parte dessa história."
+   ]
+  },
+  "limites": {
+   "titulo": "O que estes dados não dizem",
+   "texto": [
+    "Estes dados mostram tendências, não causas. Não dá para afirmar por que cada mudança aconteceu. Seca, manejo, queimadas e combate ao fogo podem todos pesar.",
+    "Os mapas de satélite têm quadradinhos (pixels) de tamanhos diferentes. O mapa de 30 metros é o principal. Os dados de 2024 e 2025 ainda são preliminares e podem mudar.",
+    "O clima vem de dados em grade, com quadradinhos de 5 a 9 km. Ele mostra a região, não cada canto do município. Os solos estão em escala de 1:250.000, então detalhes finos podem estar errados.",
+    "A reserva legal das propriedades não entrou como área protegida, porque o cadastro (CAR) é declarado pelo próprio dono e quase não foi checado. Uma faixa estreita no norte do parque também precisa ser conferida."
+   ]
+  }
+ },
+ "linha_do_tempo": [
+  {
+   "ano": "1976",
+   "texto": "Chegam as primeiras 10 famílias vindas do Sul do país, em um projeto de assentamento. Ficou conhecida como Vila dos Gaúchos."
+  },
+  {
+   "ano": "1986",
+   "texto": "A soja aparece pela primeira vez no mapa do município, com 3,1 km²."
+  },
+  {
+   "ano": "1989",
+   "texto": "É criado o Parque Nacional Grande Sertão Veredas, em 12 de abril de 1989."
+  },
+  {
+   "ano": "1995",
+   "texto": "Chapada Gaúcha vira município, por lei estadual de 21 de dezembro de 1995."
+  },
+  {
+   "ano": "1998–2000",
+   "texto": "Grandes incêndios atingem o parque."
+  },
+  {
+   "ano": "2004",
+   "texto": "O parque é ampliado e passa a ter 230.853 hectares."
+  },
+  {
+   "ano": "2007",
+   "texto": "Maior ano de fogo da série 2001–2022: 18,6% do município queima."
+  },
+  {
+   "ano": "2015",
+   "texto": "Ano mais seco (718 mm de chuva) e mais quente da série 1985–2025."
+  },
+  {
+   "ano": "2018–2021",
+   "texto": "A soja parece crescer de 62 km² para 234 km², mas quase tudo veio de lavouras que já existiam."
+  },
+  {
+   "ano": "2025",
+   "texto": "A soja chega a 293 km², cerca de 9% do município. A vegetação nativa cai para 77,6%."
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "MapBiomas",
+   "def": "Projeto que classifica o uso da terra do Brasil com imagens de satélite, ano a ano. Esta pesquisa usa a coleção 11."
+  },
+  {
+   "termo": "Sankey",
+   "def": "Gráfico de fluxo em que faixas mostram para onde foi cada tipo de área de um ano para outro. Quanto mais larga a faixa, maior a área."
+  },
+  {
+   "termo": "Vegetação nativa",
+   "def": "Vegetação original, sem plantio: o Cerrado, as matas e os campos que existiam antes da agropecuária."
+  },
+  {
+   "termo": "Agropecuária",
+   "def": "Junção de lavoura (plantações, como a soja) e pasto (criação de gado)."
+  },
+  {
+   "termo": "Mosaico de usos",
+   "def": "Área com vários usos misturados, como pequenas lavouras, pasto e pedaços de vegetação. O satélite nem sempre separa bem esses usos."
+  },
+  {
+   "termo": "Vereda",
+   "def": "Área úmida do Cerrado, com solo encharcado e vegetação de campo, onde nascem riachos."
+  },
+  {
+   "termo": "Chapada",
+   "def": "Terra alta e plana, com topo quase reto e bordas que descem em degraus."
+  },
+  {
+   "termo": "Latossolo",
+   "def": "Solo profundo e bem drenado, comum no topo das chapadas. Facilita o uso de máquinas."
+  },
+  {
+   "termo": "Foco de calor",
+   "def": "Ponto que o satélite do INPE registra quando detecta calor forte, em geral fogo."
+  },
+  {
+   "termo": "Área queimada",
+   "def": "Parte do terreno que o satélite detecta como queimada. Aqui aparece como porcentagem do município."
+  },
+  {
+   "termo": "Anomalia de chuva",
+   "def": "Quanto um ano choveu acima (positivo) ou abaixo (negativo) da média de referência."
+  },
+  {
+   "termo": "Unidade de conservação",
+   "def": "Área criada por lei para proteger a natureza, como parques e reservas. Algumas permitem uso sustentável."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "MapBiomas Coleção 11",
+   "uso": "uso e cobertura da terra, 30 m"
+  },
+  {
+   "nome": "MapBiomas Fogo 5.1",
+   "uso": "área queimada, 30 m"
+  },
+  {
+   "nome": "MODIS MCD64A1 v6.1 (NASA)",
+   "uso": "área queimada, cerca de 463 m"
+  },
+  {
+   "nome": "INPE BDQueimadas",
+   "uso": "focos de calor"
+  },
+  {
+   "nome": "CHIRPS v3.0",
+   "uso": "chuva, cerca de 5 km"
+  },
+  {
+   "nome": "ERA5-Land (via Open-Meteo)",
+   "uso": "temperatura, cerca de 9 km"
+  },
+  {
+   "nome": "Copernicus DEM GLO-30 (via Embrapa)",
+   "uso": "altitude e inclinação, 30 m"
+  },
+  {
+   "nome": "IBGE, malha municipal 2025",
+   "uso": "área do município"
+  },
+  {
+   "nome": "IBGE BDiA, pedologia 1:250.000",
+   "uso": "solos"
+  },
+  {
+   "nome": "ICMBio, limites das unidades de conservação federais",
+   "uso": "limites do parque e das áreas protegidas"
+  },
+  {
+   "nome": "JRC Global Surface Water",
+   "uso": "água superficial, 30 m"
+  },
+  {
+   "nome": "Plano de Manejo do Parque Nacional Grande Sertão Veredas (2003)",
+   "uso": "histórico e zoneamento do parque"
+  },
+  {
+   "nome": "Plano de Manejo Integrado do Fogo do PARNA GSV (2024–2027), ICMBio",
+   "uso": "manejo do fogo"
+  },
+  {
+   "nome": "Decreto nº 97.658 (1989) e decreto de ampliação (2004)",
+   "uso": "criação e ampliação do parque"
+  },
+  {
+   "nome": "Lei Estadual MG nº 12.030 (1995)",
+   "uso": "criação do município"
+  },
+  {
+   "nome": "Cadastro Ambiental Rural (CAR)",
+   "uso": "propriedades declaradas"
+  },
+  {
+   "nome": "Censo 2022, IBGE",
+   "uso": "população quilombola"
+  },
+  {
+   "nome": "Fundação Palmares, Portaria nº 26/2008",
+   "uso": "certificação quilombola"
+  },
+  {
+   "nome": "Lei nº 12.651/2012 (Código Florestal)",
+   "uso": "regras de reserva legal e APP"
+  }
+ ]
+}

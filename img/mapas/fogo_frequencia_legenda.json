@@ -1,0 +1,41 @@
+{
+  "titulo": "Anos com fogo, 1985-2025",
+  "classes": [
+    {
+      "classe": "1",
+      "anos_min": 1,
+      "anos_max": 1,
+      "cor": "#fee08b"
+    },
+    {
+      "classe": "2",
+      "anos_min": 2,
+      "anos_max": 2,
+      "cor": "#fab26e"
+    },
+    {
+      "classe": "3",
+      "anos_min": 3,
+      "anos_max": 3,
+      "cor": "#f68451"
+    },
+    {
+      "classe": "4-5",
+      "anos_min": 4,
+      "anos_max": 5,
+      "cor": "#dd5736"
+    },
+    {
+      "classe": "6-9",
+      "anos_min": 6,
+      "anos_max": 9,
+      "cor": "#ae2c1b"
+    },
+    {
+      "classe": "10+",
+      "anos_min": 10,
+      "anos_max": 255,
+      "cor": "#7f0000"
+    }
+  ]
+}

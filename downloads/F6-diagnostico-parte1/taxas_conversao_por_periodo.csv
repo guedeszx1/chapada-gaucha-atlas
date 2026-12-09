@@ -1,0 +1,7 @@
+periodo,de,ate,anos,classe,inicio_km2,fim_km2,variacao_km2,taxa_media_km2_ano,taxa_ols_km2_ano
+antes de 1989,1985,1989,4,nativa,3123.82,3042.74,-81.09,-20.27,-19.03
+antes de 1989,1985,1989,4,agropecuaria,112.72,195.71,82.99,20.75,19.43
+criação (1989) a ampliação (2004),1989,2004,15,nativa,3042.74,2909.62,-133.11,-8.87,-7.49
+criação (1989) a ampliação (2004),1989,2004,15,agropecuaria,195.71,333.46,137.75,9.18,7.91
+depois de 2004,2004,2025,21,nativa,2909.62,2526.03,-383.59,-18.27,-17.23
+depois de 2004,2004,2025,21,agropecuaria,333.46,709.95,376.49,17.93,16.89

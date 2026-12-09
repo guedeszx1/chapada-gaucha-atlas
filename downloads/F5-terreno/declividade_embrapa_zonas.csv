@@ -1,0 +1,19 @@
+zona;classe_embrapa;area_km2;pct_zona;area_total_zona_km2
+municipio;0–3% (Plano);1454.562;44.68;3255.189
+municipio;3–8% (Suave ondulado);1327.669;40.79;3255.189
+municipio;8–20% (Ondulado);299.836;9.21;3255.189
+municipio;20–45% (Forte ondulado);135.815;4.17;3255.189
+municipio;45–75% (Montanhoso);34.051;1.05;3255.189
+municipio;>75% (Escarpado);3.256;0.1;3255.189
+dentro;0–3% (Plano);46.685;34.56;135.087
+dentro;3–8% (Suave ondulado);78.45;58.07;135.087
+dentro;8–20% (Ondulado);9.423;6.98;135.087
+dentro;20–45% (Forte ondulado);0.527;0.39;135.087
+dentro;45–75% (Montanhoso);0.001;0.0;135.087
+dentro;>75% (Escarpado);0.0;0.0;135.087
+fora;0–3% (Plano);1407.876;45.12;3120.103
+fora;3–8% (Suave ondulado);1249.22;40.04;3120.103
+fora;8–20% (Ondulado);290.412;9.31;3120.103
+fora;20–45% (Forte ondulado);135.288;4.34;3120.103
+fora;45–75% (Montanhoso);34.051;1.09;3120.103
+fora;>75% (Escarpado);3.256;0.1;3120.103

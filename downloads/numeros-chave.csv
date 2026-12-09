@@ -1,0 +1,64 @@
+﻿indicador;valor;unidade;periodo;fonte;arquivo_de_origem
+Área do município de Chapada Gaúcha;3255.19;km²;—;IBGE, malha municipal 2025 (AREA_KM2);f1-limites/areas.csv
+Área dentro do PARNA Grande Sertão Veredas (no município);135.09;km²;—;ICMBio, limiteucsfederais_a (derivada);f1-limites/areas.csv
+Área fora do PARNA (no município);3120.1;km²;—;derivada (município − parque);f1-limites/areas.csv
+Vegetação nativa (florestal+savânica+campestre+campo alagado);3123.8;km²;1985;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Vegetação nativa, % do município;96.0;%;1985;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Agropecuária (pastagem+agricultura incl. soja+mosaico);112.7;km²;1985;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Savânica;2534.9;km²;1985;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Vegetação nativa (florestal+savânica+campestre+campo alagado);2526.0;km²;2025;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Vegetação nativa, % do município;77.6;%;2025;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Agropecuária (pastagem+agricultura incl. soja+mosaico);709.9;km²;2025;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Savânica;2074.4;km²;2025;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Perda líquida de vegetação nativa, 1985–2025;-597.8;km²;1985–2025;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Soja (contida em agricultura), 2025;293.2;km²;2025;MapBiomas Coleção 11, 30 m;F2-uso-cobertura/tabela_anual_chapada.csv
+Soja (contida em agricultura), 2025, % do município;9.0;%;2025;MapBiomas Coleção 11, 30 m (F2 LEIAME);F2-uso-cobertura/LEIAME.md
+Perda bruta de vegetação nativa (parcial, não é matriz);223.25;km²;1987-2000;MapBiomas Coleção 11, desmatamento por município;F2b-transicoes/perda_nativa_por_classe_origem_def_c11.csv
+Perda bruta de vegetação nativa (parcial, não é matriz);158.07;km²;2001-2010;MapBiomas Coleção 11, desmatamento por município;F2b-transicoes/perda_nativa_por_classe_origem_def_c11.csv
+Perda bruta de vegetação nativa (parcial, não é matriz);334.6;km²;2011-2025;MapBiomas Coleção 11, desmatamento por município;F2b-transicoes/perda_nativa_por_classe_origem_def_c11.csv
+Área do município queimada ao menos uma vez (mínimo);57.6;%;2000–2025;MODIS MCD64A1 v6.1 (NASA);F3-fogo/LEIAME.md
+Maior área queimada anual (pico, anos completos);18.6;%;2007;MODIS MCD64A1 v6.1 (NASA);F3-fogo/LEIAME.md
+Média anual de área queimada: município;5.69;%;2001–2022;MODIS MCD64A1 v6.1 (NASA);F6-diagnostico-parte1/tabela_resumo_chave.csv
+Média anual de área queimada: dentro do parque;4.87;%;2001–2022;MODIS MCD64A1 v6.1 (NASA);F6-diagnostico-parte1/tabela_resumo_chave.csv
+Média anual de área queimada: fora do parque;5.72;%;2001–2022;MODIS MCD64A1 v6.1 (NASA);F6-diagnostico-parte1/tabela_resumo_chave.csv
+Focos de calor INPE no município;1942;focos;2003–2025;INPE BDQueimadas, satélite de referência;F3-fogo/LEIAME.md
+Focos de calor INPE dentro do parque;32;focos;2003–2025;INPE BDQueimadas, satélite de referência;F3-fogo/LEIAME.md
+Superfície máxima de água no município;0.14;%;1984–2021 (algum momento);JRC Global Surface Water, 30 m (limite 5%);F3-agua/agua_ocorrencia_zonas.csv
+Chuva média anual;1229.5;mm;1991–2020;CHIRPS v3.0 (zona município);F4-clima/LEIAME.md
+Temperatura média anual;23.8;°C;1991–2020;ERA5-Land via Open-Meteo (zona município);F4-clima/LEIAME.md
+Ano mais seco (chuva total);718;mm;2015;CHIRPS v3.0 (zona município);F4-clima/LEIAME.md
+Tendência de temperatura;0.35;°C/década;1985–2025;ERA5-Land (descritiva, sem teste);F4-clima/LEIAME.md
+Área com declividade de 0 a 8% (relevo plano a suave ondulado);85.5;%;—;Copernicus DEM GLO-30 (Embrapa);F5-terreno/LEIAME.md
+Topo de chapada (altitude ≥ 700 m e declividade < 8%);1096.9;km²;—;Copernicus DEM + IBGE BDiA pedologia 1:250.000;F5-terreno/LEIAME.md
+Topo de chapada, % do município;33.7;%;—;Copernicus DEM + IBGE BDiA pedologia 1:250.000;F5-terreno/LEIAME.md
+Correlação fogo × chuva do mesmo ano (Spearman rho);-0.03;rho;2001–2022 (n=22);MODIS + CHIRPS;F6-diagnostico-parte1/correlacoes_fogo_clima.csv
+Taxa de perda de nativa antes de 1989;-20.27;km²/ano;1985–1989;MapBiomas Coleção 11;F6-diagnostico-parte1/taxas_conversao_por_periodo.csv
+Taxa de perda de nativa entre 1989 e 2004;-8.87;km²/ano;1989–2004;MapBiomas Coleção 11;F6-diagnostico-parte1/taxas_conversao_por_periodo.csv
+Taxa de perda de nativa depois de 2004;-18.27;km²/ano;2004–2025;MapBiomas Coleção 11;F6-diagnostico-parte1/taxas_conversao_por_periodo.csv
+Fogo médio anual, Z1 proteção integral (2001–2022);4.07;%;2001–2022;MODIS MCD64A1 v6.1;F6c-areas-protegidas/fogo_por_zona_modis.csv
+Fogo médio anual, Z2 uso sustentável (2001–2022);8.31;%;2001–2022;MODIS MCD64A1 v6.1;F6c-areas-protegidas/fogo_por_zona_modis.csv
+Fogo médio anual, Z4 sem proteção (2001–2022);5.36;%;2001–2022;MODIS MCD64A1 v6.1;F6c-areas-protegidas/fogo_por_zona_modis.csv
+Fogo médio anual, PE Serra das Araras (2001–2022);3.27;%;2001–2022;MODIS MCD64A1 v6.1;F6c-areas-protegidas/fogo_por_zona_modis.csv
+Focos INPE em Z1 proteção integral;59;focos;2003–2025;INPE BDQueimadas, satélite de referência;F6c-areas-protegidas/focos_inpe_por_zona.csv
+Focos INPE em Z4 sem proteção;1399;focos;2003–2025;INPE BDQueimadas, satélite de referência;F6c-areas-protegidas/focos_inpe_por_zona.csv
+Nativa na RDS Veredas do Acari (território inteiro), 1985;573.1;km²;1985;MapBiomas Coleção 11 (API, território da UC inteira);dados/mapbiomas/transicoes/uc_acari_1985_2000.json
+Nativa na RDS Veredas do Acari (território inteiro), 2025;549.7;km²;2025;MapBiomas Coleção 11 (API, território da UC inteira);dados/mapbiomas/transicoes/uc_acari_2010_2025.json
+Agropecuária na RDS Veredas do Acari (território inteiro), 1985 → 2025;17.4 → 41.2;km²;1985 → 2025;MapBiomas Coleção 11 (API, território da UC inteira);dados/mapbiomas/transicoes/uc_acari_*.json
+Protegido (Z1+Z2): área que mudou de classe, 2010–2025;12.73;%;2010–2025;MapBiomas C11, raster 30 m (EE);F6-diagnostico-parte2/transicoes_por_zona_resumo.csv
+Não protegido (Z3+Z4): área que mudou de classe, 2010–2025;19.25;%;2010–2025;MapBiomas C11, raster 30 m (EE);F6-diagnostico-parte2/transicoes_por_zona_resumo.csv
+Agricultura no topo de chapada, % da agricultura do município, 2025;97.54;%;2025;MapBiomas C11 30 m + Copernicus DEM + IBGE BDiA;F6-diagnostico-parte2/lavoura_x_terreno_30m.csv
+Agricultura no topo de chapada, % da agricultura do município, 1985;85.18;%;1985;MapBiomas C11 30 m + Copernicus DEM + IBGE BDiA;F6-diagnostico-parte2/lavoura_x_terreno_30m.csv
+Município que queimou ao menos uma vez, 2000–2025 (30 m);40.23;%;2000–2025;MapBiomas Fogo 5.1, 30 m (EE);F6-diagnostico-parte2/fogo_30m_vs_modis_resumo.csv
+Município que queimou ao menos uma vez, 1985–2025 (30 m);50.42;%;1985–2025;MapBiomas Fogo 5.1, 30 m (EE);F6-diagnostico-parte2/fogo_30m_vs_modis_resumo.csv
+Município que queimou ao menos uma vez, 2000–2025 (30 m agregado à grade MODIS: teste);68.84;%;2000–2025;MapBiomas Fogo 5.1, 30 m (EE), agregado a ~463 m;F3b-fogo-30m/teste_agregacao_modis_30m.csv
+Média anual de área queimada, município (30 m);2.95;%;2000–2025;MapBiomas Fogo 5.1, 30 m (EE);F3b-fogo-30m/fogo_30m_serie_anual_por_zona.csv
+Agricultura: % da área queimada por ano (30 m);6.90;%;2000–2025;MapBiomas Fogo 5.1 × Coleção 11, 30 m (EE);F3b-fogo-30m/fogo_30m_x_classe_por_zona.csv
+Vegetação nativa, Z1 proteção integral, 1985;263.3;km²;1985;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z1 proteção integral, 2025;266.6;km²;2025;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z2 uso sustentável (RDS), 1985;541.3;km²;1985;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z2 uso sustentável (RDS), 2025;516.9;km²;2025;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z3 APP fora de UC, 1985;163.3;km²;1985;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z3 APP fora de UC, 2025;138.1;km²;2025;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z4 sem proteção, 1985;2156.0;km²;1985;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Vegetação nativa, Z4 sem proteção, 2025;1604.4;km²;2025;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv
+Parcela da perda líquida de nativa (Z2+Z3+Z4) que ocorreu na Z4;91.7;%;1985–2025;MapBiomas C11, 30 m (EE);F6-diagnostico-parte2/uso_por_zona_serie_30m.csv

@@ -1,0 +1,57 @@
+﻿zona;classe_cobertura;area_media_classe_km2;area_queimada_acumulada_2000_2025_km2;pct_media_anual_da_classe_queimada
+Z1_PI;Formação florestal;16,38;0,75;0,182
+Z1_PI;Formação savânica;226,61;123,39;2,084
+Z1_PI;Formação campestre;16,89;11,23;2,522
+Z1_PI;Campo alagado e vereda;7,21;4,12;2,345
+Z1_PI;Pastagem;0,98;0,36;0,808
+Z1_PI;Agricultura (incl. soja);0,55;0,62;3,384
+Z1_PI;Mosaico de usos;0,02;0,0;
+Z1_PI;Outras;1,39;0,0;0,0
+Z2_US;Formação florestal;3,99;1,04;1,065
+Z2_US;Formação savânica;366,1;254,43;2,731
+Z2_US;Formação campestre;150,8;76,74;1,919
+Z2_US;Campo alagado e vereda;16,43;33,51;7,665
+Z2_US;Pastagem;15,07;1,16;0,307
+Z2_US;Agricultura (incl. soja);4,66;4,81;4,001
+Z2_US;Mosaico de usos;0,76;0,74;
+Z2_US;Outras;0,18;0,0;0,0
+Z3_APP;Formação florestal;11,84;1,13;0,37
+Z3_APP;Formação savânica;109,81;74,65;2,563
+Z3_APP;Formação campestre;16,02;10,11;2,365
+Z3_APP;Campo alagado e vereda;15,97;27,32;6,526
+Z3_APP;Pastagem;13,21;0,54;0,172
+Z3_APP;Agricultura (incl. soja);0,79;0,62;9,65
+Z3_APP;Mosaico de usos;0,4;0,03;2,434
+Z3_APP;Outras;2,33;0,04;0,08
+Z4_SP;Formação florestal;90,98;23,31;1,001
+Z4_SP;Formação savânica;1506,39;1218,22;3,017
+Z4_SP;Formação campestre;205,18;206,9;3,772
+Z4_SP;Campo alagado e vereda;18,91;13,56;2,795
+Z4_SP;Pastagem;135,93;20,88;0,701
+Z4_SP;Agricultura (incl. soja);269,5;373,13;7,014
+Z4_SP;Mosaico de usos;18,69;9,47;2,934
+Z4_SP;Outras;11,21;1,04;0,327
+Município;Formação florestal;123,18;26,23;0,841
+Município;Formação savânica;2208,9;1670,69;2,845
+Município;Formação campestre;388,89;304,98;2,948
+Município;Campo alagado e vereda;58,53;78,52;5,151
+Município;Pastagem;165,19;22,95;0,638
+Município;Agricultura (incl. soja);275,5;379,17;6,904
+Município;Mosaico de usos;19,87;10,24;2,986
+Município;Outras;15,12;1,08;0,257
+Protegido (Z1+Z2);Formação florestal;20,37;1,79;0,348
+Protegido (Z1+Z2);Formação savânica;592,71;377,82;2,469
+Protegido (Z1+Z2);Formação campestre;167,69;87,97;1,996
+Protegido (Z1+Z2);Campo alagado e vereda;23,65;37,63;6,128
+Protegido (Z1+Z2);Pastagem;16,05;1,53;0,356
+Protegido (Z1+Z2);Agricultura (incl. soja);5,22;5,42;3,93
+Protegido (Z1+Z2);Mosaico de usos;0,78;0,74;
+Protegido (Z1+Z2);Outras;1,57;0,0;0,0
+Não protegido (Z3+Z4);Formação florestal;102,82;24,44;0,934
+Não protegido (Z3+Z4);Formação savânica;1616,19;1292,87;2,986
+Não protegido (Z3+Z4);Formação campestre;221,2;217,01;3,67
+Não protegido (Z3+Z4);Campo alagado e vereda;34,88;40,89;4,476
+Não protegido (Z3+Z4);Pastagem;149,14;21,42;0,657
+Não protegido (Z3+Z4);Agricultura (incl. soja);270,29;373,75;7,017
+Não protegido (Z3+Z4);Mosaico de usos;19,09;9,5;2,931
+Não protegido (Z3+Z4);Outras;13,55;1,08;0,285

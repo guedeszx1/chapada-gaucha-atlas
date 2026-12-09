@@ -1,0 +1,20 @@
+zona;classe;area_km2;pct_zona;area_total_zona_km2
+municipio;Urucuia;2451.606;75.31;3255.189
+municipio;Cobertura Detrito-Laterítica Paleogênica;494.745;15.2;3255.189
+municipio;Sete Lagoas;106.592;3.27;3255.189
+municipio;Santa Fé;100.7;3.09;3255.189
+municipio;Depósitos Aluvionares Holocênicos;54.393;1.67;3255.189
+municipio;Areado;21.04;0.65;3255.189
+municipio;Três Marias;16.587;0.51;3255.189
+municipio;Cobertura Detrito-Laterítica Neo-Pleistocênica;9.527;0.29;3255.189
+dentro;Urucuia;110.293;81.65;135.087
+dentro;Areado;21.04;15.58;135.087
+dentro;Depósitos Aluvionares Holocênicos;3.69;2.73;135.087
+dentro;Cobertura Detrito-Laterítica Paleogênica;0.064;0.05;135.087
+fora;Urucuia;2341.313;75.04;3120.103
+fora;Cobertura Detrito-Laterítica Paleogênica;494.681;15.85;3120.103
+fora;Sete Lagoas;106.592;3.42;3120.103
+fora;Santa Fé;100.7;3.23;3120.103
+fora;Depósitos Aluvionares Holocênicos;50.703;1.63;3120.103
+fora;Três Marias;16.587;0.53;3120.103
+fora;Cobertura Detrito-Laterítica Neo-Pleistocênica;9.527;0.31;3120.103

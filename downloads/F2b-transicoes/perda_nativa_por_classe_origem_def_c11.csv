@@ -1,0 +1,28 @@
+﻿periodo,classe_origem,tipo_vegetacao,area_perdida_km2,pct_da_perda_do_periodo,pct_do_municipio
+1987-2000,Campo alagado e vereda,Primária,0.17,0.1,0.01
+1987-2000,Campo alagado e vereda,Secundária,0.0,0.0,0.0
+1987-2000,Formação campestre,Primária,25.93,11.6,0.8
+1987-2000,Formação campestre,Secundária,5.56,2.5,0.17
+1987-2000,Formação florestal,Primária,1.53,0.7,0.05
+1987-2000,Formação florestal,Secundária,0.0,0.0,0.0
+1987-2000,Formação savânica,Primária,184.92,82.8,5.68
+1987-2000,Formação savânica,Secundária,5.14,2.3,0.16
+1987-2000,TOTAL,todas,223.25,100.0,6.86
+2001-2010,Campo alagado e vereda,Primária,0.24,0.2,0.01
+2001-2010,Campo alagado e vereda,Secundária,0.0,0.0,0.0
+2001-2010,Formação campestre,Primária,7.54,4.8,0.23
+2001-2010,Formação campestre,Secundária,8.28,5.2,0.25
+2001-2010,Formação florestal,Primária,3.37,2.1,0.1
+2001-2010,Formação florestal,Secundária,0.05,0.0,0.0
+2001-2010,Formação savânica,Primária,130.48,82.5,4.01
+2001-2010,Formação savânica,Secundária,8.11,5.1,0.25
+2001-2010,TOTAL,todas,158.07,100.0,4.86
+2011-2025,Campo alagado e vereda,Primária,0.71,0.2,0.02
+2011-2025,Campo alagado e vereda,Secundária,0.01,0.0,0.0
+2011-2025,Formação campestre,Primária,39.41,11.8,1.21
+2011-2025,Formação campestre,Secundária,30.95,9.3,0.95
+2011-2025,Formação florestal,Primária,5.51,1.6,0.17
+2011-2025,Formação florestal,Secundária,0.53,0.2,0.02
+2011-2025,Formação savânica,Primária,239.12,71.5,7.35
+2011-2025,Formação savânica,Secundária,18.35,5.5,0.56
+2011-2025,TOTAL,todas,334.6,100.0,10.28

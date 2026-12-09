@@ -1,0 +1,4 @@
+zona;n_trechos;comprimento_total_km;area_zona_km2;densidade_drenagem_km_km2;fonte
+municipio;364;1146.9;3255.189;0.3523;ANA BHO 2017 5K (área de contribuição >= 5 km²)
+dentro;30;54.79;135.087;0.4056;ANA BHO 2017 5K (área de contribuição >= 5 km²)
+fora;338;1092.11;3120.103;0.35;ANA BHO 2017 5K (área de contribuição >= 5 km²)

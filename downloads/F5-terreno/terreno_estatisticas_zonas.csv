@@ -1,0 +1,4 @@
+zona;area_poligono_km2;area_raster_km2;altitude_min_m;altitude_max_m;altitude_media_m;altitude_mediana_m;altitude_dp_m;amplitude_m;declividade_media_pct;declividade_mediana_pct;declividade_media_graus;declividade_mediana_graus
+municipio;3255.189;3255.19;491.9;887.9;691.4;666.6;95.9;395.9;5.68;3.27;3.19;1.87
+dentro;135.087;135.08;693.0;873.4;759.2;757.4;30.7;180.4;4.3;3.62;2.46;2.07
+fora;3120.103;3120.11;491.9;887.9;688.4;660.8;96.7;395.9;5.74;3.25;3.22;1.86

@@ -1,0 +1,72 @@
+{
+  "bounds": [
+    [
+      -15.910421323154495,
+      -45.8283627031131
+    ],
+    [
+      -15.004111033006309,
+      -45.08401865869166
+    ]
+  ],
+  "formato": "[[sul, oeste], [norte, leste]] EPSG:4326",
+  "grade_linhas_colunas": [
+    3363,
+    2762
+  ],
+  "pixel_km2_aprox": 0.00086,
+  "area_km2_por_classe": {
+    "1985": {
+      "Formação florestal": 115.331,
+      "Formação savânica": 2532.528,
+      "Formação campestre": 404.016,
+      "Campo alagado e vereda": 69.188,
+      "Pastagem": 64.976,
+      "Soja": 0.0,
+      "Outras lavouras": 42.867,
+      "Mosaico de usos": 4.785,
+      "Água": 12.569,
+      "Área urbana/infra": 0.987,
+      "Outras": 5.07
+    },
+    "1985_pixels": {
+      "Formação florestal": 133850,
+      "Formação savânica": 2939191,
+      "Formação campestre": 468891,
+      "Campo alagado e vereda": 80298,
+      "Pastagem": 75409,
+      "Soja": 0,
+      "Outras lavouras": 49750,
+      "Mosaico de usos": 5553,
+      "Água": 14587,
+      "Área urbana/infra": 1145,
+      "Outras": 5884
+    },
+    "2025": {
+      "Formação florestal": 127.702,
+      "Formação savânica": 2072.768,
+      "Formação campestre": 272.165,
+      "Campo alagado e vereda": 51.43,
+      "Pastagem": 266.712,
+      "Soja": 292.669,
+      "Outras lavouras": 81.941,
+      "Mosaico de usos": 67.746,
+      "Água": 7.781,
+      "Área urbana/infra": 4.973,
+      "Outras": 6.429
+    },
+    "2025_pixels": {
+      "Formação florestal": 148208,
+      "Formação savânica": 2405604,
+      "Formação campestre": 315868,
+      "Campo alagado e vereda": 59688,
+      "Pastagem": 309539,
+      "Soja": 339664,
+      "Outras lavouras": 95099,
+      "Mosaico de usos": 78624,
+      "Água": 9031,
+      "Área urbana/infra": 5772,
+      "Outras": 7461
+    }
+  }
+}
