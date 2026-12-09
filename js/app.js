@@ -40,23 +40,32 @@ window.addEventListener("resize", () => charts.forEach(c => c.resize()));
 const titulo = (t, s) => ({ text: t, subtext: s || "", left: 0, textStyle: { fontSize: 15, fontWeight: 600, color: "#1f2a24" }, subtextStyle: { color: "#5b6660" } });
 const fonte = t => ({ graphic: [{ type: "text", right: 8, bottom: 4, style: { text: "Fonte: " + t, fill: "#8a918c", fontSize: 11 } }] });
 
+const tem = s => !!document.querySelector(s);
 Promise.all(["data/dados.json", "data/textos.json", "data/downloads.json", "img/bounds.json"].map(u => fetch(u).then(r => r.json())))
-  .then(([D, T, DL, B]) => { textos(T); kpis(D); mapa(D, B); uso(D); sankey(D); fogo(D); clima(D); terreno(D); protecao(D); downloads(DL); navAtiva(); icones(); })
+  .then(([D, T, DL, B]) => {
+    textos(T);
+    if (tem("#kpis")) kpis(D);
+    if (tem("#map") && typeof geoportal === "function") geoportal(D, B, T);
+    if (tem("#gUso")) uso(D); if (tem("#gSankey")) sankey(D); if (tem("#gFogoAno")) fogo(D); if (tem("#gClimaMes")) clima(D);
+    if (tem("#gLavTerreno")) terreno(D); if (tem("#gTaxas")) protecao(D); if (tem("#dl")) downloads(DL);
+    abasAnalise(); icones();
+  })
   .catch(e => { document.body.insertAdjacentHTML("afterbegin", `<p style="padding:20px;background:#fdd">Erro ao carregar os dados: ${e}</p>`); });
 
 // ---------- textos
 function textos(T) {
-  $("#titulo").textContent = T.titulo; $("#subtitulo").textContent = T.subtitulo; $("#pergunta").textContent = T.pergunta;
-  $("#resumo").innerHTML = T.resumo.map(x => `<li>${x}</li>`).join("");
+  const put = (sel, v, html) => { const e = $(sel); if (e) e[html ? "innerHTML" : "textContent"] = v; };
+  put("#titulo", T.titulo); put("#subtitulo", T.subtitulo); put("#pergunta", T.pergunta);
+  put("#resumo", T.resumo.map(x => `<li>${x}</li>`).join(""), 1);
   for (const [k, s] of Object.entries(T.secoes)) {
     const sec = document.getElementById(k); if (!sec) continue;
     const h = sec.querySelector("h2"); if (h) h.textContent = s.titulo;
     const t = sec.querySelector(".txt"); if (t) t.innerHTML = s.texto.map(p => `<p>${p}</p>`).join("");
     const c = sec.querySelector(".como"); if (c && s.como_ler) c.textContent = s.como_ler;
   }
-  $("#linha").innerHTML = T.linha_do_tempo.map(x => `<li><b>${x.ano}</b><span>${x.texto}</span></li>`).join("");
-  $("#gloss").innerHTML = T.glossario.map(g => `<div><dt>${g.termo}</dt><dd>${g.def}</dd></div>`).join("");
-  $("#fontesL").innerHTML = T.fontes.map(f => `<li><b>${f.nome}</b>${f.uso ? " — " + f.uso : ""}</li>`).join("");
+  put("#linha", T.linha_do_tempo.map(x => `<li><b>${x.ano}</b><span>${x.texto}</span></li>`).join(""), 1);
+  put("#gloss", T.glossario.map(g => `<div><dt>${g.termo}</dt><dd>${g.def}</dd></div>`).join(""), 1);
+  put("#fontesL", T.fontes.map(f => `<li><b>${f.nome}</b>${f.uso ? " — " + f.uso : ""}</li>`).join(""), 1);
 }
 
 function kpis(D) {
@@ -303,10 +312,16 @@ function downloads(L) {
   $("#busca").addEventListener("input", desenha); $("#tipoDl").addEventListener("change", desenha); desenha();
 }
 
-function navAtiva() {
-  const links = [...document.querySelectorAll(".topo nav a")];
-  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("ativo", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-40% 0px -55% 0px" });
-  document.querySelectorAll("main section[id]").forEach(s => obs.observe(s));
+// abas da página de análises: uma seção por vez, com endereço (#fogo etc.)
+function abasAnalise() {
+  const abas = [...document.querySelectorAll(".sub-abas a")]; if (!abas.length) return;
+  const mostra = () => {
+    const id = (location.hash || abas[0].getAttribute("href")).slice(1);
+    document.querySelectorAll(".secao").forEach(s => s.hidden = s.id !== id);
+    abas.forEach(a => a.classList.toggle("ativa", a.getAttribute("href") === "#" + id));
+    setTimeout(() => charts.forEach(c => c.resize()), 30);
+  };
+  window.addEventListener("hashchange", mostra); mostra();
 }
 
 function icones() {

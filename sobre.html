@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre a pesquisa · Chapada Gaúcha 1985–2025</title>
+<meta name="description" content="Mapa interativo e painéis com os resultados de um diagnóstico ambiental de Chapada Gaúcha (MG), 1985–2025: uso da terra, fogo, clima, terreno e áreas protegidas.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=EB+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/geoportal.css">
+</head>
+<body class="">
+<header class="topo"><a class="marca" href="index.html"><span data-ic="pino"></span>Chapada Gaúcha <span>1985–2025</span></a><nav class="nav-pag"><a href="index.html"><span data-ic="mapa"></span>Geoportal</a><a href="analises.html"><span data-ic="grafico"></span>Análises</a><a href="sobre.html" class="ativo"><span data-ic="livro"></span>Sobre a pesquisa</a><a href="dados.html"><span data-ic="baixar"></span>Dados e downloads</a></nav></header>
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-txt">
+    <p class="sobre">Diagnóstico ambiental · Norte de Minas Gerais</p>
+    <h1 id="titulo">Da vereda à soja</h1>
+    <p class="sub" id="subtitulo"></p>
+    <p class="pergunta" id="pergunta"></p>
+    <ul class="resumo" id="resumo"></ul>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</section>
+<section id="lugar" class="bloco"><h2></h2><div class="txt"></div></section>
+<section id="conclusao" class="bloco destaque"><h2></h2><div class="txt"></div></section>
+<section id="limites" class="bloco"><h2></h2><div class="txt"></div></section>
+<section id="tempo" class="bloco"><h2>Linha do tempo</h2><ol class="linha" id="linha"></ol></section>
+<section id="glossario" class="bloco"><h2>Glossário</h2><dl id="gloss" class="gloss"></dl></section>
+<section id="fontes" class="bloco"><h2>De onde vêm os dados</h2><ul id="fontesL" class="fontes"></ul></section>
+</main>
+<footer>Dados públicos: MapBiomas, IBGE, ICMBio, INPE, NASA (MODIS), CHIRPS, ERA5-Land, Copernicus. Os mapas e números são de uma pesquisa acadêmica e servem para estudo; não substituem documentos oficiais.</footer>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<script src="js/icones.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

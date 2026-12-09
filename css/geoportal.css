@@ -1,0 +1,76 @@
+/* Geoportal: mapa em tela cheia, catálogo à esquerda, informações à direita */
+body.gp{height:100vh;overflow:hidden;display:flex;flex-direction:column}
+.topo{gap:28px}
+.marca{display:inline-flex;align-items:center;gap:8px}
+.marca .ic{color:var(--terra)}
+.nav-pag{display:flex;gap:4px}
+.nav-pag a{display:inline-flex;align-items:center;gap:7px;color:var(--tinta);text-decoration:none;font-size:.9rem;padding:7px 12px;border-radius:99px;white-space:nowrap}
+.nav-pag a:hover{background:#eef3ec}
+.nav-pag a.ativo{background:var(--verde);color:#fff}
+.gp-main{flex:1;min-height:0;display:grid;grid-template-columns:310px minmax(0,1fr) 380px}
+.gp-side,.gp-info{background:var(--papel);display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.gp-side{border-right:1px solid var(--linha)}
+.gp-info{border-left:1px solid var(--linha)}
+.gp-side-cab{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-bottom:1px solid var(--linha)}
+.gp-side-cab h2{font-size:1.45rem;margin:0}
+.gp-tabs{display:flex;gap:4px}
+.gp-tabs button{font:inherit;font-size:.88rem;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--linha);background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;color:var(--tinta)}
+.gp-tabs button.ativa{background:#eef3ec;border-color:#bcd3bb;color:var(--verde);font-weight:600}
+.gp-fechar{display:none;border:0;background:none;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--suave)}
+.gp-tab,.gp-info-corpo{overflow-y:auto;padding:10px 14px 18px;flex:1}
+.grupo{margin:6px 0 12px}
+.grupo>h3{display:flex;align-items:center;gap:8px;font:700 .78rem/1 "Public Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--terra);margin:12px 0 6px}
+.camada{border:1px solid var(--linha);border-radius:10px;background:#fff;margin:6px 0;transition:border-color .15s}
+.camada.on{border-color:#a9c8a6;background:#f6faf4}
+.camada-l{display:flex;align-items:center;gap:8px;padding:8px 10px;cursor:pointer;font-size:.9rem}
+.camada-l input{accent-color:var(--verde);width:16px;height:16px;flex:none}
+.camada-l .nome{flex:1}
+.camada-l .tag{font-size:.68rem;font-weight:700;color:#2e6da4;background:#e6f0f8;border-radius:99px;padding:2px 7px}
+.camada-l .inf{border:0;background:none;color:var(--suave);cursor:pointer;padding:2px;display:grid;place-items:center;font-size:16px}
+.camada-l .inf:hover{color:var(--verde)}
+.camada-o{display:none;align-items:center;gap:8px;padding:0 10px 9px 34px;font-size:.78rem;color:var(--suave)}
+.camada.on .camada-o{display:flex}
+.camada-o input{flex:1;accent-color:var(--verde)}
+.gp-mapa{position:relative;min-width:0}
+.gp #map{height:100%;min-height:0;border:0;border-radius:0}
+.gp-tempo{position:absolute;left:50%;transform:translateX(-50%);bottom:40px;z-index:800;width:min(720px,calc(100% - 32px));display:flex;align-items:center;gap:12px;background:rgba(255,253,248,.96);border:1px solid var(--linha);border-radius:14px;padding:10px 14px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.gp-tempo input{flex:1;accent-color:var(--verde)}
+.gp-tempo-rot{font-size:.78rem;color:var(--suave);max-width:140px;line-height:1.2}
+.gp #anoTxt{font-family:"EB Garamond",serif;font-size:1.8rem;font-weight:600;color:var(--verde);min-width:3ch}
+.gp-coord{position:absolute;left:10px;bottom:6px;z-index:700;font-size:.74rem;background:rgba(255,255,255,.85);border-radius:6px;padding:3px 8px;color:var(--suave);font-variant-numeric:tabular-nums}
+.gp-botoes-mob{display:none}
+.consulta{background:#f6faf4;border:1px solid #cfe0cb;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:.88rem}
+.consulta h4{margin:0 0 6px;font-size:.95rem;display:flex;align-items:center;gap:6px}
+.consulta dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.consulta dt{color:var(--suave)}
+.consulta dd{margin:0;font-weight:600}
+.consulta i.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid rgba(0,0,0,.2)}
+.legenda .leg-bloco{margin:0 0 14px}
+.legenda .leg-bloco>b{display:block;margin-bottom:5px}
+.legenda .vazio{color:var(--suave)}
+.pag-cab{padding:40px 0 18px}
+.pag-cab h1{font-size:clamp(2rem,4vw,3rem)}
+.kpis-linha{grid-template-columns:repeat(6,1fr);margin-top:18px}
+.kpis-linha .kpi b{font-size:1.7rem}
+.sub-abas{position:sticky;top:57px;z-index:50;display:flex;gap:6px;flex-wrap:wrap;background:var(--fundo);padding:10px 0 14px}
+.sub-abas a{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--tinta);border:1px solid var(--linha);background:#fff;border-radius:99px;padding:8px 14px;font-size:.92rem}
+.sub-abas a.ativa{background:var(--verde);border-color:var(--verde);color:#fff}
+@media (max-width:1150px){.gp-main{grid-template-columns:280px minmax(0,1fr) 330px}.kpis-linha{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){
+  .gp-main{grid-template-columns:1fr}
+  .gp-side,.gp-info{position:fixed;top:0;bottom:0;z-index:1200;width:min(360px,92vw);box-shadow:0 0 30px rgba(0,0,0,.25);transform:translateX(-105%);transition:transform .2s}
+  .gp-side{left:0}.gp-info{right:0;transform:translateX(105%)}
+  .gp-side.aberto,.gp-info.aberto{transform:none}
+  .gp-fechar{display:block}
+  .gp-botoes-mob{display:flex;gap:8px;position:absolute;top:10px;right:10px;z-index:800}
+  .gp-botoes-mob button{font:inherit;font-size:.85rem;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--linha);background:#fff;border-radius:99px;padding:7px 12px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+  .gp-tempo{bottom:28px}.gp-tempo-rot{display:none}
+  .nav-pag a{padding:6px 9px;font-size:.82rem}
+  .kpis-linha{grid-template-columns:1fr 1fr}
+}
+.fonte-cam{font-size:.8rem;color:var(--suave);display:flex;align-items:center;gap:6px;margin:8px 0 0}
+.gp .ano-resumo{margin-top:6px}
+.gp .graf-mapa{height:300px}
+.secao{scroll-margin-top:130px}
+.nav-pag{overflow-x:auto;scrollbar-width:none;max-width:100%}
+@media (max-width:860px){body.gp .topo{flex-direction:row;align-items:center;gap:10px}body.gp .marca span:last-child{display:none}}

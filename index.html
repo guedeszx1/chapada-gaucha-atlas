@@ -3,141 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chapada Gaúcha (MG) · O que mudou no Cerrado desde 1985</title>
-<meta name="description" content="Mapa interativo e painéis com os resultados de um diagnóstico ambiental de Chapada Gaúcha (MG), 1985–2025: uso da terra, fogo, clima, terreno e áreas protegidas.">
+<title>Geoportal · Chapada Gaúcha 1985–2025</title>
+<meta name="description" content="Geoportal de Chapada Gaúcha (MG), 1985–2025: uso da terra, fogo, chuva, relevo, solos e áreas protegidas num mapa interativo.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=EB+Garamond:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/geoportal.css">
 </head>
-<body>
-<header class="topo">
-  <a class="marca" href="#inicio">Chapada Gaúcha <span>1985–2025</span></a>
-  <nav>
-    <a href="#mapa">Atlas</a>
-    <a href="#uso">Uso da terra</a>
-    <a href="#transicoes">Mudanças</a>
-    <a href="#fogo">Fogo</a>
-    <a href="#clima">Clima</a>
-    <a href="#terreno">Terreno</a>
-    <a href="#protecao">Proteção</a>
-    <a href="#tempo">Linha do tempo</a>
-    <a href="#baixar">Baixar dados</a>
-  </nav>
+<body class="gp">
+<header class="topo"><a class="marca" href="index.html"><span data-ic="pino"></span>Chapada Gaúcha <span>1985–2025</span></a>
+  <nav class="nav-pag"><a href="index.html" class="ativo"><span data-ic="mapa"></span>Geoportal</a><a href="analises.html"><span data-ic="grafico"></span>Análises</a><a href="sobre.html"><span data-ic="livro"></span>Sobre a pesquisa</a><a href="dados.html"><span data-ic="baixar"></span>Dados e downloads</a></nav>
 </header>
 
-<main>
-<section id="inicio" class="hero">
-  <div class="hero-txt">
-    <p class="sobre">Diagnóstico ambiental · Norte de Minas Gerais</p>
-    <h1 id="titulo">Da vereda à soja</h1>
-    <p class="sub" id="subtitulo"></p>
-    <p class="pergunta" id="pergunta"></p>
-    <ul class="resumo" id="resumo"></ul>
-  </div>
-  <div class="kpis" id="kpis"></div>
-</section>
+<div class="gp-main">
+  <aside class="gp-side" id="gpSide">
+    <div class="gp-side-cab">
+      <div class="gp-tabs" role="tablist"><button class="ativa" data-tab="catalogo"><span data-ic="camadas"></span>Camadas</button><button data-tab="legenda"><span data-ic="mapa"></span>Legenda</button></div>
+      <button class="gp-fechar" data-fecha="gpSide" aria-label="Fechar painel">×</button>
+    </div>
+    <div class="gp-tab" id="tab-catalogo"><div id="catalogo"></div></div>
+    <div class="gp-tab" id="tab-legenda" hidden><div id="legenda" class="legenda"></div></div>
+  </aside>
 
-<section id="mapa" class="atlas">
-  <div class="atlas-cab">
-    <h2>Atlas interativo</h2>
-    <div class="abas" role="tablist">
-      <button data-modo="uso" class="ativa"><span data-ic="arvore"></span>Uso da terra</button>
-      <button data-modo="fogo"><span data-ic="fogo"></span>Fogo</button>
-      <button data-modo="chuva"><span data-ic="chuva"></span>Chuva</button>
-      <button data-modo="relevo"><span data-ic="montanha"></span>Relevo e solos</button>
-      <button data-modo="protecao"><span data-ic="escudo"></span>Áreas protegidas</button>
+  <div class="gp-mapa">
+    <div id="map"></div>
+    <div class="gp-tempo" id="gpTempo">
+      <button id="play" aria-label="Animar os anos"></button>
+      <span class="gp-tempo-rot" id="tempoRot">Uso da terra</span>
+      <input type="range" id="ano" min="1985" max="2025" value="2025" step="1" aria-label="Ano">
+      <output id="anoTxt">2025</output>
+      <button id="media" class="pill" hidden>Média 1991–2020</button>
     </div>
+    <div class="gp-coord" id="coord">Passe o mouse no mapa</div>
+    <div class="gp-botoes-mob"><button data-abre="gpSide"><span data-ic="camadas"></span>Camadas</button><button data-abre="gpInfo"><span data-ic="grafico"></span>Informações</button></div>
   </div>
-  <div class="mapa-grid">
-    <div class="mapa-wrap">
-      <div id="map"></div>
-      <div class="ano-ctrl" id="anoCtrl">
-        <button id="play" aria-label="Animar os anos"></button>
-        <input type="range" id="ano" min="1985" max="2025" value="2025" step="1" aria-label="Ano">
-        <output id="anoTxt">2025</output>
-        <button id="media" class="pill" hidden>Média 1991–2020</button>
-      </div>
-      <div id="clique" class="clique">Clique no mapa para ver o que há em cada lugar.</div>
-    </div>
-    <aside class="mapa-painel">
-      <h3 id="modoTit"></h3>
-      <p id="modoTxt" class="modo-txt"></p>
+
+  <aside class="gp-info" id="gpInfo">
+    <div class="gp-side-cab"><h2 id="infoTit">Da vereda à soja</h2><button class="gp-fechar" data-fecha="gpInfo" aria-label="Fechar painel">×</button></div>
+    <div class="gp-info-corpo">
+      <div id="consulta" class="consulta" hidden></div>
+      <p id="infoTxt" class="modo-txt"></p>
       <div id="graMapa" class="graf-mapa"></div>
       <div id="anoResumo" class="ano-resumo"></div>
-      <details class="camadas" open><summary><span data-ic="camadas"></span>Camadas e legenda</summary>
-        <div id="extras"></div>
-        <label><input type="checkbox" id="cUcs" checked> Limites das áreas protegidas</label>
-        <label><input type="checkbox" id="cRios"> Rios e córregos</label>
-        <label class="opac">Transparência <input type="range" id="opac" min="20" max="100" value="85"></label>
-        <div id="legenda" class="legenda"></div>
-      </details>
-    </aside>
-  </div>
-</section>
-
-<section id="lugar" class="bloco"><h2></h2><div class="txt"></div></section>
-<h2 class="painel-tit">Painéis detalhados</h2>
-<section id="uso" class="bloco"><div class="cab"><h2></h2><div class="filtro"><label>Área: <select id="zonaUso"></select></label></div></div>
-  <div class="txt"></div><p class="como"></p>
-  <div class="graf g-alto" id="gUso"></div>
-  <div class="duas"><div class="graf" id="gUsoPizza"></div><div class="graf" id="gNativaAgro"></div></div>
-</section>
-
-<section id="transicoes" class="bloco"><div class="cab"><h2></h2><div class="filtro">
-  <label>Área: <select id="zonaSk"></select></label>
-  <label>Período: <select id="perSk"><option value="1985-2004">1985 → 2004</option><option value="2004-2025">2004 → 2025</option></select></label>
-  <label class="chk"><input type="checkbox" id="soMud"> Só o que mudou</label></div></div>
-  <div class="txt"></div><p class="como"></p>
-  <div class="graf g-alto" id="gSankey"></div>
-</section>
-
-<section id="fogo" class="bloco"><div class="cab"><h2></h2><div class="filtro"><label>Comparar: <select id="zonaFogo" multiple size="1"></select></label></div></div>
-  <div class="txt"></div><p class="como"></p>
-  <div class="graf" id="gFogoAno"></div>
-  <div class="duas"><div class="graf" id="gFogoMes"></div><div class="graf" id="gFogoZona"></div></div>
-  <div class="duas"><div class="graf" id="gFocos"></div><div class="graf" id="gFogoClasse"></div></div>
-</section>
-
-<section id="clima" class="bloco"><div class="cab"><h2></h2></div>
-  <div class="txt"></div><p class="como"></p>
-  <div class="duas"><div class="graf" id="gClimaMes"></div><div class="graf" id="gChuvaAno"></div></div>
-  <div class="graf" id="gTemp"></div>
-  <div class="graf" id="gFogoChuva"></div>
-</section>
-
-<section id="terreno" class="bloco"><div class="cab"><h2></h2><div class="filtro"><label>Recorte: <select id="corteT"><option value="posição">Posição no relevo</option><option value="solo">Tipo de solo</option><option value="declividade">Inclinação do terreno</option></select></label></div></div>
-  <div class="txt"></div><p class="como"></p>
-  <div class="graf" id="gLavTerreno"></div>
-  <div class="duas"><div class="graf" id="gSolos"></div><div class="graf" id="gDecliv"></div></div>
-</section>
-
-<section id="protecao" class="bloco"><div class="cab"><h2></h2></div>
-  <div class="txt"></div><p class="como"></p>
-  <div class="duas"><div class="graf" id="gTaxas"></div><div class="graf" id="gZonasNativa"></div></div>
-  <div class="graf" id="gZonasArea"></div>
-</section>
-
-<section id="conclusao" class="bloco destaque"><h2></h2><div class="txt"></div></section>
-<section id="limites" class="bloco"><h2></h2><div class="txt"></div></section>
-
-<section id="tempo" class="bloco"><h2>Linha do tempo</h2><ol class="linha" id="linha"></ol></section>
-
-<section id="baixar" class="bloco"><div class="cab"><h2>Baixar mapas, gráficos e planilhas</h2>
-  <div class="filtro"><input type="search" id="busca" placeholder="Procurar arquivo…"> <select id="tipoDl"><option value="">Todos</option><option value="png">Imagens (PNG)</option><option value="pdf">Mapas (PDF)</option><option value="csv">Planilhas (CSV)</option></select></div></div>
-  <p class="intro">Tudo o que a pesquisa produziu, livre para baixar. As planilhas (CSV) abrem no Excel, LibreOffice ou Google Planilhas.</p>
-  <div id="dl" class="dl"></div>
-</section>
-
-<section id="glossario" class="bloco"><h2>Glossário</h2><dl id="gloss" class="gloss"></dl></section>
-<section id="fontes" class="bloco"><h2>De onde vêm os dados</h2><ul id="fontesL" class="fontes"></ul></section>
-</main>
-<footer>Dados públicos: MapBiomas, IBGE, ICMBio, INPE, NASA (MODIS), CHIRPS, ERA5-Land, Copernicus. Os mapas e números são de uma pesquisa acadêmica e servem para estudo; não substituem documentos oficiais.</footer>
+      <div id="infoExtra"></div>
+    </div>
+  </aside>
+</div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 <script src="js/icones.js"></script>
 <script src="js/app.js"></script>
-<script src="js/atlas.js"></script>
+<script src="js/geoportal.js"></script>
 </body>
 </html>
