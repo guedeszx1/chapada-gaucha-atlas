@@ -86,3 +86,17 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:30px 20px 5
 .painel-tit{margin:10px 0 18px}
 .leaflet-container{font-family:"Public Sans",sans-serif}
 @media (max-width:1000px){.mapa-grid{grid-template-columns:1fr}#map{height:62vh;min-height:420px}}
+
+/* ícones vetoriais */
+.ic{display:inline-block;vertical-align:-.14em;flex:none}
+.abas button{display:inline-flex;align-items:center;gap:7px}
+.abas button .ic{width:1.1em;height:1.1em}
+.h2-ic{width:.9em;height:.9em;margin-right:.35em;color:var(--terra);vertical-align:-.08em}
+.kpi-ic{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#e7efe6;color:var(--verde);margin-bottom:8px;font-size:18px}
+.kpi.terra .kpi-ic{background:#f8e5dc;color:#b5441b}
+#play{display:grid;place-items:center;font-size:17px}
+.clique{display:flex;gap:8px;align-items:flex-start}.clique .ic{width:1.2em;height:1.2em;color:var(--verde);margin-top:1px}
+.camadas summary{display:flex;align-items:center;gap:6px}
+.ano-resumo .ic{color:var(--verde);width:1.05em;height:1.05em}
+.leaflet-tooltip .ic{color:#c0392b}
+.pill .ic{vertical-align:-.15em}

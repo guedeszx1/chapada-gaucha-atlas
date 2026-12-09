@@ -42,18 +42,18 @@
   <div class="atlas-cab">
     <h2>Atlas interativo</h2>
     <div class="abas" role="tablist">
-      <button data-modo="uso" class="ativa">🌳 Uso da terra</button>
-      <button data-modo="fogo">🔥 Fogo</button>
-      <button data-modo="chuva">🌧️ Chuva</button>
-      <button data-modo="relevo">⛰️ Relevo e solos</button>
-      <button data-modo="protecao">🛡️ Áreas protegidas</button>
+      <button data-modo="uso" class="ativa"><span data-ic="arvore"></span>Uso da terra</button>
+      <button data-modo="fogo"><span data-ic="fogo"></span>Fogo</button>
+      <button data-modo="chuva"><span data-ic="chuva"></span>Chuva</button>
+      <button data-modo="relevo"><span data-ic="montanha"></span>Relevo e solos</button>
+      <button data-modo="protecao"><span data-ic="escudo"></span>Áreas protegidas</button>
     </div>
   </div>
   <div class="mapa-grid">
     <div class="mapa-wrap">
       <div id="map"></div>
       <div class="ano-ctrl" id="anoCtrl">
-        <button id="play" aria-label="Animar os anos">▶</button>
+        <button id="play" aria-label="Animar os anos"></button>
         <input type="range" id="ano" min="1985" max="2025" value="2025" step="1" aria-label="Ano">
         <output id="anoTxt">2025</output>
         <button id="media" class="pill" hidden>Média 1991–2020</button>
@@ -65,7 +65,7 @@
       <p id="modoTxt" class="modo-txt"></p>
       <div id="graMapa" class="graf-mapa"></div>
       <div id="anoResumo" class="ano-resumo"></div>
-      <details class="camadas" open><summary>Camadas e legenda</summary>
+      <details class="camadas" open><summary><span data-ic="camadas"></span>Camadas e legenda</summary>
         <div id="extras"></div>
         <label><input type="checkbox" id="cUcs" checked> Limites das áreas protegidas</label>
         <label><input type="checkbox" id="cRios"> Rios e córregos</label>
@@ -136,6 +136,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<script src="js/icones.js"></script>
 <script src="js/app.js"></script>
 <script src="js/atlas.js"></script>
 </body>

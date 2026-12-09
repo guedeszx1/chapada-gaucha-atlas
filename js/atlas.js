@@ -50,7 +50,7 @@ function mapa(D, B) {
     if (modo === "fogo") {
       const q = await pixel(`img/fogo/${ano}.png`, ll), fq = await pixel("img/mapas/fogo_frequencia.png", ll), leg = window._legFogo;
       const vezes = fq && leg ? perto(fq, leg.classes.map(c => [c.cor, c.classe])) : null;
-      h = `${q ? `🔥 <b>Queimou em ${ano}</b>` : `Não queimou em ${ano}`}<br>Entre 1985 e 2025 este ponto queimou em <b>${vezes ? vezes + (vezes === "1" ? " ano" : " anos") : "nenhum ano"}</b>.`;
+      h = `${q ? `${ic("fogo")} <b>Queimou em ${ano}</b>` : `Não queimou em ${ano}`}<br>Entre 1985 e 2025 este ponto queimou em <b>${vezes ? vezes + (vezes === "1" ? " ano" : " anos") : "nenhum ano"}</b>.`;
     }
     if (modo === "relevo") { h = "Use as camadas de solos e geologia ao lado e clique nas manchas coloridas para ver o nome."; }
     if (modo === "chuva") return; // a grade trata o clique
@@ -73,7 +73,7 @@ function mapa(D, B) {
     est = E1;
     estacoes = L.layerGroup(L1.map(s => { const prin = s.codigo === E1.codigo;
       return L.circleMarker([s.lat, s.lon], { radius: prin ? 10 : 6, color: "#fff", weight: 2, fillColor: prin ? "#c0392b" : "#34495e", fillOpacity: 1 })
-        .bindTooltip(`${prin ? "⭐ " : ""}Estação ${s.nome} (${s.operador})`, { direction: "top" })
+        .bindTooltip(`${prin ? ic("estrela") + " " : ""}Estação ${s.nome} (${s.operador})`, { direction: "top" })
         .on("click", e => { L.DomEvent.stopPropagation(e); if (prin) grafEstacao(); L.popup().setLatLng([s.lat, s.lon]).setContent(`<b>Estação pluviométrica ${s.nome}</b><br>Código ANA ${s.codigo} · ${s.operador}${s.inicio ? " · desde " + s.inicio : ""}${prin ? "<br><i>Série medida mostrada no gráfico ao lado.</i>" : ""}`).openOn(map); }); }));
     if (modo === "chuva") ativar("chuva");
   });
@@ -109,7 +109,7 @@ function mapa(D, B) {
     gm.setOption(Object.assign({}, base, { title: tit("Chuva por ano neste quadrado do mapa", `satélite CHIRPS (~5 km) · média 1991–2020: ${fmt(p.media)} mm`), tooltip: { trigger: "axis", valueFormatter: v => fmt(v) + " mm" },
       xAxis: { type: "category", data: ANOS.map(String) }, yAxis: { type: "value", name: "mm" },
       series: [{ type: "bar", data: ANOS.map(a => ({ value: p[a], itemStyle: { color: rampa(p[a]) } })), markLine: { symbol: "none", label: { formatter: "média" }, lineStyle: { color: "#1f2a24", type: "dashed" }, data: [{ yAxis: p.media }] } }] }), true);
-    $("#anoResumo").innerHTML = `<button class="pill" id="voltaEst">← Voltar para a estação</button>`; $("#voltaEst").onclick = grafEstacao;
+    $("#anoResumo").innerHTML = `<button class="pill" id="voltaEst">${ic("voltar")} Voltar para a estação</button>`; $("#voltaEst").onclick = grafEstacao;
   }
   function grafRelevo() {
     const R = D.lavoura_terreno.filter(r => r.corte === "posição"), anos = [...new Set(R.map(r => r.ano))], fx = [...new Set(R.map(r => r.faixa))];
@@ -134,14 +134,14 @@ function mapa(D, B) {
 
   // ---------- textos e resumo por modo
   const MODOS = {
-    uso: ["Uso da terra, ano a ano", "Cada cor é um tipo de cobertura (MapBiomas, 30 m). Aperte ▶ para ver o Cerrado virar lavoura e pasto. Clique no mapa para saber o que havia num ponto."],
+    uso: ["Uso da terra, ano a ano", "Cada cor é um tipo de cobertura (MapBiomas, 30 m). Aperte o botão de animar para ver o Cerrado virar lavoura e pasto. Clique no mapa para saber o que havia num ponto."],
     fogo: ["Onde e quando queimou", "Em laranja, o que queimou no ano escolhido. Ligue “Somar todos os anos” para ver os lugares que queimam com mais frequência."],
     chuva: ["Chuva acumulada no ano", "Cada quadrado (~5 km) mostra a chuva do ano estimada por satélite (CHIRPS). O ponto vermelho é a estação Gaúchos (ANA), que mede a chuva no chão. Clique num quadrado ou na estação."],
     relevo: ["Relevo, solos e rochas", "Verde nas partes baixas, marrom nas altas. O topo plano da chapada é onde a lavoura se instalou. Ligue solos e geologia e clique nas manchas."],
     protecao: ["Áreas protegidas", "Parques (verde-água) e a Reserva de Desenvolvimento Sustentável (amarelo). Compare o uso da terra dentro e fora delas. Clique numa área para ver os números."],
   };
   const resumoAno = () => { const U = D.uso_anual, i = U.anos.indexOf(ano), nat = NATIVAS.reduce((s, c) => s + U.classes[c][i], 0), agr = ["Pastagem", "Agricultura (inclui soja)", "Mosaico de usos"].reduce((s, c) => s + U.classes[c][i], 0);
-    return `<b>Em ${ano}</b>: 🌳 ${fmt(nat)} km² de vegetação nativa (${fmt(100 * nat / 3255.19, 1)}%) · 🌾 ${fmt(agr)} km² de lavoura e pasto · 🫘 ${fmt(U.soja[i])} km² de soja`; };
+    return `<b>Em ${ano}</b>: ${ic("arvore")} ${fmt(nat)} km² de vegetação nativa (${fmt(100 * nat / 3255.19, 1)}%) · ${ic("broto")} ${fmt(agr)} km² de lavoura e pasto · ${ic("grao")} ${fmt(U.soja[i])} km² de soja`; };
   const resumoChuva = () => { if (!est) return ""; const v = est.anual[ano], c = est.chirps_no_ponto[ano]; const m = D.clima_anual.find(r => +r.ano === ano);
     return chuvaMedia ? "Mostrando a <b>média de 1991 a 2020</b>: cerca de 1.230 mm por ano no município." : `<b>${ano}</b> · estação Gaúchos: ${v != null ? "<b>" + fmt(v) + " mm</b>" : "sem ano completo"} · satélite no ponto: ${fmt(c)} mm${m ? ` · município: ${fmt(n(m["chuva_total_mm (CHIRPS)"]))} mm (${n(m.anom_chuva_pct) > 0 ? "+" : ""}${fmt(n(m.anom_chuva_pct))}% da média)` : ""}`; };
   const resumoFogo = () => { const z = D.fogo_30m_por_zona; return `<b>Em ${ano}</b> queimou ${fmt(z["Município"][ano], 1)}% do município · ${fmt(z["Z1_PI"][ano], 1)}% dos parques · ${fmt(z["Z4_SP"][ano], 1)}% das terras sem proteção`; };
@@ -189,7 +189,7 @@ function mapa(D, B) {
     if (ucs) { ucs.setStyle(f => ({ fillOpacity: m === "protecao" ? .12 : 0 })); if ($("#cUcs").checked) ucs.addTo(map).bringToFront(); }
     mun && mun.bringToFront();
     $("#modoTit").textContent = MODOS[m][0]; $("#modoTxt").textContent = MODOS[m][1];
-    $("#clique").textContent = { uso: "👆 Clique no mapa para ver o que havia em cada ponto no ano escolhido.", fogo: "👆 Clique para saber se o ponto queimou e quantas vezes.", chuva: "👆 Clique num quadrado para ver a chuva dele ano a ano, ou na estação vermelha.", relevo: "👆 Ligue solos ou geologia ao lado e clique nas manchas.", protecao: "👆 Clique numa área protegida para ver os números dela." }[m];
+    $("#clique").innerHTML = ic("clique") + " " + { uso: "Clique no mapa para ver o que havia em cada ponto no ano escolhido.", fogo: "Clique para saber se o ponto queimou e quantas vezes.", chuva: "Clique num quadrado para ver a chuva dele ano a ano, ou na estação vermelha.", relevo: "Ligue solos ou geologia ao lado e clique nas manchas.", protecao: "Clique numa área protegida para ver os números dela." }[m];
     ({ uso: grafUso, fogo: grafFogo, chuva: grafEstacao, relevo: grafRelevo, protecao: grafProtecao })[m]();
     setAno(ano, true); legenda();
   }
@@ -208,10 +208,11 @@ function mapa(D, B) {
   $("#media").addEventListener("click", () => { chuvaMedia = !chuvaMedia; $("#media").classList.toggle("on", chuvaMedia); grade && grade.setStyle(estiloGrade); $("#anoResumo").innerHTML = resumoChuva(); });
   let timer = null;
   $("#play").addEventListener("click", () => {
-    if (timer) { clearInterval(timer); timer = null; $("#play").textContent = "▶"; return; }
-    let a = ano >= 2025 ? 1984 : ano; $("#play").textContent = "❚❚";
-    timer = setInterval(() => { a++; setAno(a); if (a >= 2025) { clearInterval(timer); timer = null; $("#play").textContent = "▶"; } }, 500);
+    if (timer) { clearInterval(timer); timer = null; $("#play").innerHTML = ic("play"); return; }
+    let a = ano >= 2025 ? 1984 : ano; $("#play").innerHTML = ic("pausa");
+    timer = setInterval(() => { a++; setAno(a); if (a >= 2025) { clearInterval(timer); timer = null; $("#play").innerHTML = ic("play"); } }, 500);
   });
+  $("#play").innerHTML = ic("play");
   ativar("uso");
   window._atlas = { ativar, setAno };
 }

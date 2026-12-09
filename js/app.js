@@ -41,7 +41,7 @@ const titulo = (t, s) => ({ text: t, subtext: s || "", left: 0, textStyle: { fon
 const fonte = t => ({ graphic: [{ type: "text", right: 8, bottom: 4, style: { text: "Fonte: " + t, fill: "#8a918c", fontSize: 11 } }] });
 
 Promise.all(["data/dados.json", "data/textos.json", "data/downloads.json", "img/bounds.json"].map(u => fetch(u).then(r => r.json())))
-  .then(([D, T, DL, B]) => { textos(T); kpis(D); mapa(D, B); uso(D); sankey(D); fogo(D); clima(D); terreno(D); protecao(D); downloads(DL); navAtiva(); })
+  .then(([D, T, DL, B]) => { textos(T); kpis(D); mapa(D, B); uso(D); sankey(D); fogo(D); clima(D); terreno(D); protecao(D); downloads(DL); navAtiva(); icones(); })
   .catch(e => { document.body.insertAdjacentHTML("afterbegin", `<p style="padding:20px;background:#fdd">Erro ao carregar os dados: ${e}</p>`); });
 
 // ---------- textos
@@ -69,7 +69,8 @@ function kpis(D) {
     [fmt(n(nk({ ind: "Chuva média anual" }).valor)) + " mm", "de chuva por ano, em média (1991–2020)"],
     ["+" + fmt(n(nk({ ind: "Tendência de temperatura" }).valor), 2) + " °C", "por década: a região está esquentando"],
   ];
-  $("#kpis").innerHTML = k.map(([v, t, c]) => `<div class="kpi ${c || ""}"><b>${v}</b><span>${t}</span></div>`).join("");
+  const ik = ["arvore", "mapa", "grao", "fogo", "chuva", "termometro"];
+  $("#kpis").innerHTML = k.map(([v, t, c], i) => `<div class="kpi ${c || ""}"><span class="kpi-ic">${ic(ik[i])}</span><b>${v}</b><span>${t}</span></div>`).join("");
 }
 
 // ---------- uso da terra
@@ -306,4 +307,11 @@ function navAtiva() {
   const links = [...document.querySelectorAll(".topo nav a")];
   const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("ativo", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-40% 0px -55% 0px" });
   document.querySelectorAll("main section[id]").forEach(s => obs.observe(s));
+}
+
+function icones() {
+  const m = { mapa: "mapa", lugar: "pino", uso: "arvore", transicoes: "troca", fogo: "fogo", clima: "chuva", terreno: "montanha", protecao: "escudo", conclusao: "ok", limites: "alerta", tempo: "relogio", baixar: "baixar", glossario: "livro", fontes: "dados" };
+  for (const [id, nome] of Object.entries(m)) { const h = document.querySelector(`#${id} h2`); if (h && !h.querySelector(".ic")) h.insertAdjacentHTML("afterbegin", ic(nome, "h2-ic")); }
+  document.querySelector(".painel-tit")?.insertAdjacentHTML("afterbegin", ic("grafico", "h2-ic"));
+  iconizar();
 }
