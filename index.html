@@ -40,13 +40,13 @@
   </div>
 
   <aside class="gp-info" id="gpInfo">
-    <div class="gp-side-cab"><h2 id="infoTit">Da vereda à soja</h2><button class="gp-fechar" data-fecha="gpInfo" aria-label="Fechar painel">×</button></div>
+    <div class="gp-side-cab"><h2 id="infoTit">Gráficos das camadas ativas</h2><button class="gp-fechar" data-fecha="gpInfo" aria-label="Fechar painel">×</button></div>
     <div class="gp-info-corpo">
       <div id="consulta" class="consulta" hidden></div>
       <p id="infoTxt" class="modo-txt"></p>
-      <div id="graMapa" class="graf-mapa"></div>
-      <div id="anoResumo" class="ano-resumo"></div>
-      <div id="infoExtra"></div>
+      <div id="filtrosG" class="filtros-g" hidden></div>
+      <div id="cards"></div>
+      <p id="semCards" class="vazio" hidden>Ligue uma camada no catálogo para ver os gráficos dela aqui.</p>
     </div>
   </aside>
 </div>
@@ -55,6 +55,7 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 <script src="js/icones.js"></script>
 <script src="js/app.js"></script>
+<script src="js/diagnostico.js"></script>
 <script src="js/geoportal.js"></script>
 </body>
 </html>
